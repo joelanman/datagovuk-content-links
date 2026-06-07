@@ -1,0 +1,3059 @@
+{
+  "checkedAt": "2026-06-07T10:52:42.778Z",
+  "summary": {
+    "filesScanned": 90,
+    "externalUrlsTotal": 184,
+    "uniqueUrlsChecked": 182,
+    "httpOk": 163,
+    "httpRedirected": 13,
+    "httpBroken": 6,
+    "httpBlocked": 0,
+    "llmStale": 5,
+    "localDataOk": 15,
+    "localDataMissing": 0
+  },
+  "broken": [
+    {
+      "url": "https://environment.data.gov.uk/dataset/32e2ff04-0c14-4544-b107-baa1552d0eee",
+      "status": "TIMEOUT",
+      "error": "This operation was aborted",
+      "referencedBy": [
+        {
+          "file": "collections/environment/aerial-photography.md",
+          "title": "Aerial photography mapping",
+          "pageUrl": "https://www.data.gov.uk/collections/environment/aerial-photography"
+        }
+      ]
+    },
+    {
+      "url": "https://environment.data.gov.uk/dataset/dae203a8-ba24-4c54-bab0-866b9faadb58",
+      "status": "TIMEOUT",
+      "error": "This operation was aborted",
+      "referencedBy": [
+        {
+          "file": "collections/environment/aerial-photography.md",
+          "title": "Aerial photography mapping",
+          "pageUrl": "https://www.data.gov.uk/collections/environment/aerial-photography"
+        }
+      ]
+    },
+    {
+      "url": "https://environment.data.gov.uk/dataset/9fede91f-5acd-4fd2-9bd8-98153fa3c2ff",
+      "status": "TIMEOUT",
+      "error": "This operation was aborted",
+      "referencedBy": [
+        {
+          "file": "collections/environment/coastal-erosion.md",
+          "title": "Coastal erosion",
+          "pageUrl": "https://www.data.gov.uk/collections/environment/coastal-erosion"
+        }
+      ]
+    },
+    {
+      "url": "https://environment.data.gov.uk/dataset/3fb3c2d7-292c-4e0a-bd5b-d8e4e1fe2947",
+      "status": "TIMEOUT",
+      "error": "This operation was aborted",
+      "referencedBy": [
+        {
+          "file": "collections/environment/rail-noise.md",
+          "title": "Rail noise",
+          "pageUrl": "https://www.data.gov.uk/collections/environment/rail-noise"
+        }
+      ]
+    },
+    {
+      "url": "https://environment.data.gov.uk/dataset/562c9d56-7c2d-4d42-83bb-578d6e97a517",
+      "status": "TIMEOUT",
+      "error": "This operation was aborted",
+      "referencedBy": [
+        {
+          "file": "collections/environment/road-noise.md",
+          "title": "Road noise",
+          "pageUrl": "https://www.data.gov.uk/collections/environment/road-noise"
+        }
+      ]
+    },
+    {
+      "url": "https://environment.data.gov.uk/dataset/21e15f12-0df8-4bfc-b763-45226c16a8ac",
+      "status": "TIMEOUT",
+      "error": "This operation was aborted",
+      "referencedBy": [
+        {
+          "file": "collections/environment/storm-overflows.md",
+          "title": "Storm overflows",
+          "pageUrl": "https://www.data.gov.uk/collections/environment/storm-overflows"
+        }
+      ]
+    }
+  ],
+  "blocked": [],
+  "redirects": [
+    {
+      "url": "https://phw.nhs.wales/topic/child-measurement-programme/#reports",
+      "finalUrl": "https://phw.nhs.wales/topic/child-measurement-programme/",
+      "referencedBy": [
+        {
+          "file": "collections/early-years/child-height-and-weight.md",
+          "title": "Child height and weight",
+          "pageUrl": "https://www.data.gov.uk/collections/early-years/child-height-and-weight"
+        }
+      ]
+    },
+    {
+      "url": "https://reports.ofsted.gov.uk",
+      "finalUrl": "https://reports.ofsted.gov.uk/",
+      "referencedBy": [
+        {
+          "file": "collections/early-years/childcare-providers.md",
+          "title": "Childcare providers",
+          "pageUrl": "https://www.data.gov.uk/collections/early-years/childcare-providers"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/collections/vaccine-uptake#cover-of-vaccination-evaluated-rapidly-programme",
+      "finalUrl": "https://www.gov.uk/government/collections/vaccine-uptake",
+      "referencedBy": [
+        {
+          "file": "collections/early-years/childhood-vaccinations.md",
+          "title": "Childhood vaccinations",
+          "pageUrl": "https://www.data.gov.uk/collections/early-years/childhood-vaccinations"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/collections/child-and-maternal-health-statistics#child-development-outcomes-at-2-to-2-and-a-half-years",
+      "finalUrl": "https://www.gov.uk/government/collections/child-and-maternal-health-statistics",
+      "referencedBy": [
+        {
+          "file": "collections/early-years/early-years-development-review.md",
+          "title": "Early years development review",
+          "pageUrl": "https://www.data.gov.uk/collections/early-years/early-years-development-review"
+        }
+      ]
+    },
+    {
+      "url": "https://datacatalogue.ukdataservice.ac.uk/series/series/200020#abstract",
+      "finalUrl": "https://datacatalogue.ukdataservice.ac.uk/series/series/200020",
+      "referencedBy": [
+        {
+          "file": "collections/early-years/long-term-development-learning-and-wellbeing-studies.md",
+          "title": "Long-term development, learning and wellbeing studies",
+          "pageUrl": "https://www.data.gov.uk/collections/early-years/long-term-development-learning-and-wellbeing-studies"
+        }
+      ]
+    },
+    {
+      "url": "https://www.metoffice.gov.uk",
+      "finalUrl": "https://www.metoffice.gov.uk/",
+      "referencedBy": [
+        {
+          "file": "collections/environment/weather.md",
+          "title": "Weather",
+          "pageUrl": "https://www.data.gov.uk/collections/environment/weather"
+        }
+      ]
+    },
+    {
+      "url": "https://www.planning.data.gov.uk",
+      "finalUrl": "https://www.planning.data.gov.uk/",
+      "referencedBy": [
+        {
+          "file": "collections/land-and-property/planning-data.md",
+          "title": "Planning data",
+          "pageUrl": "https://www.data.gov.uk/collections/land-and-property/planning-data"
+        }
+      ]
+    },
+    {
+      "url": "https://landregistry.data.gov.uk/app/ppd",
+      "finalUrl": "http://landregistry.data.gov.uk/app/ppd/",
+      "referencedBy": [
+        {
+          "file": "collections/land-and-property/property-price-paid.md",
+          "title": "Property price paid",
+          "pageUrl": "https://www.data.gov.uk/collections/land-and-property/property-price-paid"
+        }
+      ]
+    },
+    {
+      "url": "https://www.nisra.gov.uk/statistics/people-and-communities/deprivation",
+      "finalUrl": "https://www.nisra.gov.uk/statistics/people-and-communities/deprivation-and-poverty",
+      "referencedBy": [
+        {
+          "file": "collections/people/deprivation.md",
+          "title": "Deprivation",
+          "pageUrl": "https://www.data.gov.uk/collections/people/deprivation"
+        }
+      ]
+    },
+    {
+      "url": "https://explore-education-statistics.service.gov.uk",
+      "finalUrl": "https://explore-education-statistics.service.gov.uk/",
+      "referencedBy": [
+        {
+          "file": "collections/people/pupil-attendance.md",
+          "title": "Pupil attendance",
+          "pageUrl": "https://www.data.gov.uk/collections/people/pupil-attendance"
+        }
+      ]
+    },
+    {
+      "url": "https://roadtraffic.dft.gov.uk",
+      "finalUrl": "https://roadtraffic.dft.gov.uk/",
+      "referencedBy": [
+        {
+          "file": "collections/transport/road-traffic.md",
+          "title": "Road traffic",
+          "pageUrl": "https://www.data.gov.uk/collections/transport/road-traffic"
+        }
+      ]
+    },
+    {
+      "url": "http://api.gov.uk/",
+      "finalUrl": "https://www.api.gov.uk/",
+      "referencedBy": [
+        {
+          "file": "data-manual/apis-and-technical-guidance.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/apis-and-technical-guidance"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/implementing-a-data-quality-action-plan",
+      "finalUrl": "https://www.gov.uk/government/publications/implement-a-data-quality-action-plan",
+      "referencedBy": [
+        {
+          "file": "data-manual/data-management.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/data-management"
+        }
+      ]
+    }
+  ],
+  "llmResults": [
+    {
+      "url": "https://www.gov.uk/government/collections/commodity-prices",
+      "status": "CURRENT",
+      "evidence": "Last updated 22 July 2019; no stale signals found; individual datasets show 2026 updates",
+      "newUrl": null,
+      "files": [
+        "collections/business-and-economy/agricultural-commodity-prices.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/business-and-economy/agricultural-commodity-prices.md",
+          "title": "Agricultural commodity prices",
+          "pageUrl": "https://www.data.gov.uk/collections/business-and-economy/agricultural-commodity-prices"
+        }
+      ]
+    },
+    {
+      "url": "https://www.bankofengland.co.uk/boeapps/database/Bank-Rate.asp",
+      "status": "CURRENT",
+      "evidence": "Date Changed 18 Dec 25 is the most recent entry, and the page title is 'Official Bank Rate history' without any superseded or archived indicators.",
+      "newUrl": null,
+      "files": [
+        "collections/business-and-economy/bank-of-england-interest-rates.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/business-and-economy/bank-of-england-interest-rates.md",
+          "title": "Bank of England interest rates",
+          "pageUrl": "https://www.data.gov.uk/collections/business-and-economy/bank-of-england-interest-rates"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/collections/electricity-statistics",
+      "status": "CURRENT",
+      "evidence": "Last updated 18 December 2025; no stale signals found",
+      "newUrl": null,
+      "files": [
+        "collections/business-and-economy/electricity.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/business-and-economy/electricity.md",
+          "title": "Electricity",
+          "pageUrl": "https://www.data.gov.uk/collections/business-and-economy/electricity"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/collections/quarterly-energy-prices",
+      "status": "CURRENT",
+      "evidence": "Last updated 31 March 2026",
+      "newUrl": null,
+      "files": [
+        "collections/business-and-economy/energy-prices.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/business-and-economy/energy-prices.md",
+          "title": "Energy prices",
+          "pageUrl": "https://www.data.gov.uk/collections/business-and-economy/energy-prices"
+        }
+      ]
+    },
+    {
+      "url": "https://ratings.food.gov.uk/",
+      "status": "CURRENT",
+      "evidence": "",
+      "newUrl": null,
+      "files": [
+        "collections/business-and-economy/food-hygiene-ratings.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/business-and-economy/food-hygiene-ratings.md",
+          "title": "Food hygiene ratings",
+          "pageUrl": "https://www.data.gov.uk/collections/business-and-economy/food-hygiene-ratings"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/statistical-data-sets/oil-and-petroleum-products-monthly-statistics",
+      "status": "CURRENT",
+      "evidence": "Last updated 28 May 2026",
+      "newUrl": null,
+      "files": [
+        "collections/business-and-economy/fuel-and-oil-prices.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/business-and-economy/fuel-and-oil-prices.md",
+          "title": "Fuel and oil prices",
+          "pageUrl": "https://www.data.gov.uk/collections/business-and-economy/fuel-and-oil-prices"
+        }
+      ]
+    },
+    {
+      "url": "https://register-of-charities.charitycommission.gov.uk/en/charity-search",
+      "status": "CURRENT",
+      "evidence": "",
+      "newUrl": null,
+      "files": [
+        "collections/business-and-economy/get-charity-information.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/business-and-economy/get-charity-information.md",
+          "title": "Get charity information",
+          "pageUrl": "https://www.data.gov.uk/collections/business-and-economy/get-charity-information"
+        }
+      ]
+    },
+    {
+      "url": "https://find-and-update.company-information.service.gov.uk/",
+      "status": "CURRENT",
+      "evidence": "URL does not contain stale signals or '/enacted' suffix",
+      "newUrl": null,
+      "files": [
+        "collections/business-and-economy/get-company-information.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/business-and-economy/get-company-information.md",
+          "title": "Get company information",
+          "pageUrl": "https://www.data.gov.uk/collections/business-and-economy/get-company-information"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ons.gov.uk/economy/inflationandpriceindices",
+      "status": "CURRENT",
+      "evidence": "Release date: 20 May 2026; Next release: 17 June 2026; No stale signals found",
+      "newUrl": null,
+      "files": [
+        "collections/business-and-economy/inflation.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/business-and-economy/inflation.md",
+          "title": "Inflation",
+          "pageUrl": "https://www.data.gov.uk/collections/business-and-economy/inflation"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/statistics/uk-trade-in-numbers/uk-trade-in-numbers-web-version",
+      "status": "CURRENT",
+      "evidence": "Updated 21 May 2026",
+      "newUrl": null,
+      "files": [
+        "collections/business-and-economy/uk-trade.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/business-and-economy/uk-trade.md",
+          "title": "UK trade",
+          "pageUrl": "https://www.data.gov.uk/collections/business-and-economy/uk-trade"
+        }
+      ]
+    },
+    {
+      "url": "https://fingertips.phe.org.uk/static-reports/obesity-physical-activity-nutrition/national-child-measurement-programme-2024-2025-academic-year.html",
+      "status": "CURRENT",
+      "evidence": "The page title explicitly states 'annual report, academic year 2024 to 2025' and the text confirms 'In 2024 to 2025 the NCMP collected height and weight measurements', indicating this is the latest data available for that academic year. No stale signals or superseding indicators are present in the text.",
+      "newUrl": null,
+      "files": [
+        "collections/early-years/child-height-and-weight.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/early-years/child-height-and-weight.md",
+          "title": "Child height and weight",
+          "pageUrl": "https://www.data.gov.uk/collections/early-years/child-height-and-weight"
+        }
+      ]
+    },
+    {
+      "url": "https://digital.nhs.uk/data-and-information/publications/statistical/national-child-measurement-programme",
+      "status": "CURRENT",
+      "evidence": "The page lists the '2023/24 School Year' report as 'Latest statistics' with a publication date of '5 November 2024', and mentions the '2024/25 annual report' was published in 'November 2025', indicating the current page serves as the main hub for ongoing and future data rather than a specific superseded report.",
+      "newUrl": null,
+      "files": [
+        "collections/early-years/child-height-and-weight.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/early-years/child-height-and-weight.md",
+          "title": "Child height and weight",
+          "pageUrl": "https://www.data.gov.uk/collections/early-years/child-height-and-weight"
+        }
+      ]
+    },
+    {
+      "url": "https://publichealthscotland.scot/publications/show-all-releases?id=20566",
+      "status": "CURRENT",
+      "evidence": "School year 2024 to 2025 (Latest release) Published on 16 Dec 2025",
+      "newUrl": null,
+      "files": [
+        "collections/early-years/child-height-and-weight.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/early-years/child-height-and-weight.md",
+          "title": "Child height and weight",
+          "pageUrl": "https://www.data.gov.uk/collections/early-years/child-height-and-weight"
+        }
+      ]
+    },
+    {
+      "url": "https://www.opendata.nhs.scot/dataset/primary-1-body-mass-index-bmi-statistics",
+      "status": "CURRENT",
+      "evidence": "No stale signals detected",
+      "newUrl": null,
+      "files": [
+        "collections/early-years/child-height-and-weight.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/early-years/child-height-and-weight.md",
+          "title": "Child height and weight",
+          "pageUrl": "https://www.data.gov.uk/collections/early-years/child-height-and-weight"
+        }
+      ]
+    },
+    {
+      "url": "https://phw.nhs.wales/topic/child-measurement-programme/#reports",
+      "status": "CURRENT",
+      "evidence": "The page content describes the active Child Measurement Programme for Wales, including current operational details (e.g., 'At present all children attending reception year... will be offered weight and height measurement'), and does not contain any signals indicating it is superseded, replaced, or archived. The URL structure matches the active site pattern for this topic.",
+      "newUrl": null,
+      "files": [
+        "collections/early-years/child-height-and-weight.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/early-years/child-height-and-weight.md",
+          "title": "Child height and weight",
+          "pageUrl": "https://www.data.gov.uk/collections/early-years/child-height-and-weight"
+        }
+      ]
+    },
+    {
+      "url": "https://publichealthwales.shinyapps.io/ChildMeasurementProgrammeDashboard/",
+      "status": "UNCLEAR",
+      "evidence": "Page displays 'Please Wait' and contains no substantive content to determine current version status.",
+      "newUrl": null,
+      "files": [
+        "collections/early-years/child-height-and-weight.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/early-years/child-height-and-weight.md",
+          "title": "Child height and weight",
+          "pageUrl": "https://www.data.gov.uk/collections/early-years/child-height-and-weight"
+        }
+      ]
+    },
+    {
+      "url": "https://www.publichealth.hscni.net/publications?keys=statistical+profile+of+children%27s+health",
+      "status": "CURRENT",
+      "evidence": "The page lists the 'Statistical profile of Children's Health in Northern Ireland 2023/24' published on 25 April 2025, which is the most recent publication available on this page (the next one is from 2022/23). No stale signals such as 'superseded' or 'replaced' are present in the text, and the URL does not contain '/enacted'.",
+      "newUrl": null,
+      "files": [
+        "collections/early-years/child-height-and-weight.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/early-years/child-height-and-weight.md",
+          "title": "Child height and weight",
+          "pageUrl": "https://www.data.gov.uk/collections/early-years/child-height-and-weight"
+        }
+      ]
+    },
+    {
+      "url": "https://reports.ofsted.gov.uk",
+      "status": "CURRENT",
+      "evidence": "URL https://reports.ofsted.gov.uk is the primary landing page for Ofsted inspection reports and does not contain stale signals such as 'not the latest', 'superseded', 'replaced', 'archived', or 'historic'. The page offers a search function for current reports and links to recent updates (e.g., 'Check inspection reports published last week').",
+      "newUrl": null,
+      "files": [
+        "collections/early-years/childcare-providers.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/early-years/childcare-providers.md",
+          "title": "Childcare providers",
+          "pageUrl": "https://www.data.gov.uk/collections/early-years/childcare-providers"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/collections/early-years-and-childcare-statistics",
+      "status": "CURRENT",
+      "evidence": "Last updated 5 March 2026; Latest data includes 5 March 2026 release; No stale signals found",
+      "newUrl": null,
+      "files": [
+        "collections/early-years/childcare-providers.md",
+        "collections/people/early-years-and-childcare-inspections-and-outcomes.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/early-years/childcare-providers.md",
+          "title": "Childcare providers",
+          "pageUrl": "https://www.data.gov.uk/collections/early-years/childcare-providers"
+        },
+        {
+          "file": "collections/people/early-years-and-childcare-inspections-and-outcomes.md",
+          "title": "Early years and childcare inspections and outcomes",
+          "pageUrl": "https://www.data.gov.uk/collections/people/early-years-and-childcare-inspections-and-outcomes"
+        }
+      ]
+    },
+    {
+      "url": "https://explore-education-statistics.service.gov.uk/find-statistics/childcare-and-early-years-provider-survey/releases",
+      "status": "CURRENT",
+      "evidence": "Latest release is Reporting year 2025 (11 December 2025)",
+      "newUrl": null,
+      "files": [
+        "collections/early-years/childcare-providers.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/early-years/childcare-providers.md",
+          "title": "Childcare providers",
+          "pageUrl": "https://www.data.gov.uk/collections/early-years/childcare-providers"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/browse/childcare-parenting/childcare",
+      "status": "CURRENT",
+      "evidence": "URL matches current GOV.UK browse page for childcare, no stale signals or legislation.gov.uk enacted markers present",
+      "newUrl": null,
+      "files": [
+        "collections/early-years/childcare-providers.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/early-years/childcare-providers.md",
+          "title": "Childcare providers",
+          "pageUrl": "https://www.data.gov.uk/collections/early-years/childcare-providers"
+        }
+      ]
+    },
+    {
+      "url": "https://ukhsa-dashboard.data.gov.uk/cover/childhood-vaccinations",
+      "status": "CURRENT",
+      "evidence": "Last updated on Thursday, 9 October 2025",
+      "newUrl": null,
+      "files": [
+        "collections/early-years/childhood-vaccinations.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/early-years/childhood-vaccinations.md",
+          "title": "Childhood vaccinations",
+          "pageUrl": "https://www.data.gov.uk/collections/early-years/childhood-vaccinations"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/collections/vaccine-uptake#cover-of-vaccination-evaluated-rapidly-programme",
+      "status": "CURRENT",
+      "evidence": "Last updated 28 May 2026; no stale signals found",
+      "newUrl": null,
+      "files": [
+        "collections/early-years/childhood-vaccinations.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/early-years/childhood-vaccinations.md",
+          "title": "Childhood vaccinations",
+          "pageUrl": "https://www.data.gov.uk/collections/early-years/childhood-vaccinations"
+        }
+      ]
+    },
+    {
+      "url": "https://publichealthscotland.scot/publications/show-all-releases?id=20562",
+      "status": "CURRENT",
+      "evidence": "The top item in the list is explicitly labeled 'Latest release' with a publication date of 24 Mar 2026, which is the most recent date available.",
+      "newUrl": null,
+      "files": [
+        "collections/early-years/childhood-vaccinations.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/early-years/childhood-vaccinations.md",
+          "title": "Childhood vaccinations",
+          "pageUrl": "https://www.data.gov.uk/collections/early-years/childhood-vaccinations"
+        }
+      ]
+    },
+    {
+      "url": "https://www.opendata.nhs.scot/dataset/childhood-immunisation-statistics",
+      "status": "CURRENT",
+      "evidence": "No stale signals detected",
+      "newUrl": null,
+      "files": [
+        "collections/early-years/childhood-vaccinations.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/early-years/childhood-vaccinations.md",
+          "title": "Childhood vaccinations",
+          "pageUrl": "https://www.data.gov.uk/collections/early-years/childhood-vaccinations"
+        }
+      ]
+    },
+    {
+      "url": "https://scotland.shinyapps.io/phs-vaccination-surveillance/",
+      "status": "UNCLEAR",
+      "evidence": "<quote>Please Wait</quote>",
+      "newUrl": null,
+      "files": [
+        "collections/early-years/childhood-vaccinations.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/early-years/childhood-vaccinations.md",
+          "title": "Childhood vaccinations",
+          "pageUrl": "https://www.data.gov.uk/collections/early-years/childhood-vaccinations"
+        }
+      ]
+    },
+    {
+      "url": "https://phw.nhs.wales/knowledge-article/cover-national-childhood-immunisation-uptake-data/",
+      "status": "CURRENT",
+      "evidence": "No stale signals detected",
+      "newUrl": null,
+      "files": [
+        "collections/early-years/childhood-vaccinations.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/early-years/childhood-vaccinations.md",
+          "title": "Childhood vaccinations",
+          "pageUrl": "https://www.data.gov.uk/collections/early-years/childhood-vaccinations"
+        }
+      ]
+    },
+    {
+      "url": "https://www.publichealth.hscni.net/publications/annual-immunisation-and-vaccine-preventable-diseases-reports",
+      "status": "CURRENT",
+      "evidence": "No stale signals detected",
+      "newUrl": null,
+      "files": [
+        "collections/early-years/childhood-vaccinations.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/early-years/childhood-vaccinations.md",
+          "title": "Childhood vaccinations",
+          "pageUrl": "https://www.data.gov.uk/collections/early-years/childhood-vaccinations"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/collections/child-and-maternal-health-statistics#child-development-outcomes-at-2-to-2-and-a-half-years",
+      "status": "CURRENT",
+      "evidence": "Last updated 6 May 2026",
+      "newUrl": null,
+      "files": [
+        "collections/early-years/early-years-development-review.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/early-years/early-years-development-review.md",
+          "title": "Early years development review",
+          "pageUrl": "https://www.data.gov.uk/collections/early-years/early-years-development-review"
+        }
+      ]
+    },
+    {
+      "url": "https://publichealthscotland.scot/publications/show-all-releases?id=20569",
+      "status": "CURRENT",
+      "evidence": "Scotland 2024 to 2025 (Latest release) Published on 28 Apr 2026",
+      "newUrl": null,
+      "files": [
+        "collections/early-years/early-years-development-review.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/early-years/early-years-development-review.md",
+          "title": "Early years development review",
+          "pageUrl": "https://www.data.gov.uk/collections/early-years/early-years-development-review"
+        }
+      ]
+    },
+    {
+      "url": "https://www.opendata.nhs.scot/group/early-child-development",
+      "status": "CURRENT",
+      "evidence": "No stale signals detected",
+      "newUrl": null,
+      "files": [
+        "collections/early-years/early-years-development-review.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/early-years/early-years-development-review.md",
+          "title": "Early years development review",
+          "pageUrl": "https://www.data.gov.uk/collections/early-years/early-years-development-review"
+        }
+      ]
+    },
+    {
+      "url": "https://fingertips.phe.org.uk/static-reports/health-trends-in-england/England/overview.html",
+      "status": "CURRENT",
+      "evidence": "No stale signals detected",
+      "newUrl": null,
+      "files": [
+        "collections/early-years/early-years-health-indicators.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/early-years/early-years-health-indicators.md",
+          "title": "Early years health indicators",
+          "pageUrl": "https://www.data.gov.uk/collections/early-years/early-years-health-indicators"
+        }
+      ]
+    },
+    {
+      "url": "https://fingertips.phe.org.uk/profiles",
+      "status": "CURRENT",
+      "evidence": "No stale signals detected",
+      "newUrl": null,
+      "files": [
+        "collections/early-years/early-years-health-indicators.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/early-years/early-years-health-indicators.md",
+          "title": "Early years health indicators",
+          "pageUrl": "https://www.data.gov.uk/collections/early-years/early-years-health-indicators"
+        }
+      ]
+    },
+    {
+      "url": "https://fingertips.phe.org.uk/profile/guidance/supporting-information/api",
+      "status": "CURRENT",
+      "evidence": "No stale signals detected",
+      "newUrl": null,
+      "files": [
+        "collections/early-years/early-years-health-indicators.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/early-years/early-years-health-indicators.md",
+          "title": "Early years health indicators",
+          "pageUrl": "https://www.data.gov.uk/collections/early-years/early-years-health-indicators"
+        }
+      ]
+    },
+    {
+      "url": "https://scotland.shinyapps.io/ScotPHO_profiles_tool/",
+      "status": "UNCLEAR",
+      "evidence": "<quote>Please Wait</quote>",
+      "newUrl": null,
+      "files": [
+        "collections/early-years/early-years-health-indicators.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/early-years/early-years-health-indicators.md",
+          "title": "Early years health indicators",
+          "pageUrl": "https://www.data.gov.uk/collections/early-years/early-years-health-indicators"
+        }
+      ]
+    },
+    {
+      "url": "https://phw.nhs.wales/",
+      "status": "CURRENT",
+      "evidence": "No stale signals detected",
+      "newUrl": null,
+      "files": [
+        "collections/early-years/early-years-health-indicators.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/early-years/early-years-health-indicators.md",
+          "title": "Early years health indicators",
+          "pageUrl": "https://www.data.gov.uk/collections/early-years/early-years-health-indicators"
+        }
+      ]
+    },
+    {
+      "url": "https://www.health-ni.gov.uk/articles/health-review-statistics-pre-school-children",
+      "status": "CURRENT",
+      "evidence": "Current publication section lists 'Healthy child, healthy future: health review statistics for Northern Ireland 2024/25' as the active document, with no stale signals present.",
+      "newUrl": null,
+      "files": [
+        "collections/early-years/early-years-health-indicators.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/early-years/early-years-health-indicators.md",
+          "title": "Early years health indicators",
+          "pageUrl": "https://www.data.gov.uk/collections/early-years/early-years-health-indicators"
+        }
+      ]
+    },
+    {
+      "url": "https://explore-education-statistics.service.gov.uk/find-statistics?themeId=e6e31160-fe79-4556-f3a9-08d86094b9e8&sortBy=newest",
+      "status": "CURRENT",
+      "evidence": "No stale signals detected",
+      "newUrl": null,
+      "files": [
+        "collections/early-years/education-statistics.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/early-years/education-statistics.md",
+          "title": "Education statistics",
+          "pageUrl": "https://www.data.gov.uk/collections/early-years/education-statistics"
+        }
+      ]
+    },
+    {
+      "url": "https://api.education.gov.uk/statistics/docs/",
+      "status": "CURRENT",
+      "evidence": "Last reviewed 17 July 2025; no stale signals detected",
+      "newUrl": null,
+      "files": [
+        "collections/early-years/education-statistics.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/early-years/education-statistics.md",
+          "title": "Education statistics",
+          "pageUrl": "https://www.data.gov.uk/collections/early-years/education-statistics"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.scot/collections/early-learning-and-childcare-statistics/",
+      "status": "CURRENT",
+      "evidence": "The page explicitly states that data from 2012 to 2024 has been revised and users should refer to the 2025 version onwards, implying the current page is the active version for 2025 and later. No stale signals like 'superseded' or 'archived' are present in the text, and the URL does not contain '/enacted'.",
+      "newUrl": null,
+      "files": [
+        "collections/early-years/education-statistics.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/early-years/education-statistics.md",
+          "title": "Education statistics",
+          "pageUrl": "https://www.data.gov.uk/collections/early-years/education-statistics"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.wales/statistics-and-research?keywords=&field_policy_areas%5B35%5D=35&field_stats_research_type%5B1%5D=1&All=All&published_after=&published_before=",
+      "status": "CURRENT",
+      "evidence": "The page displays 'Released' and lacks any stale signals such as 'not the latest', 'superseded', 'replaced', 'archived', or 'historic'. The URL does not contain '/enacted' which would indicate legislation.gov.uk content that is superseded.",
+      "newUrl": null,
+      "files": [
+        "collections/early-years/education-statistics.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/early-years/education-statistics.md",
+          "title": "Education statistics",
+          "pageUrl": "https://www.data.gov.uk/collections/early-years/education-statistics"
+        }
+      ]
+    },
+    {
+      "url": "https://www.education-ni.gov.uk/topics/statistics-education",
+      "status": "CURRENT",
+      "evidence": "No stale signals detected",
+      "newUrl": null,
+      "files": [
+        "collections/early-years/education-statistics.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/early-years/education-statistics.md",
+          "title": "Education statistics",
+          "pageUrl": "https://www.data.gov.uk/collections/early-years/education-statistics"
+        }
+      ]
+    },
+    {
+      "url": "https://children2020s.ipsos.com/",
+      "status": "CURRENT",
+      "evidence": "The page describes the active 'Children of the 2020s' study, mentions future stages (Age 5 survey), and provides links to current surveys (Age 9 months, 2, 3, 4 years). No stale signals or superseding indicators were found in the text.",
+      "newUrl": null,
+      "files": [
+        "collections/early-years/long-term-development-learning-and-wellbeing-studies.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/early-years/long-term-development-learning-and-wellbeing-studies.md",
+          "title": "Long-term development, learning and wellbeing studies",
+          "pageUrl": "https://www.data.gov.uk/collections/early-years/long-term-development-learning-and-wellbeing-studies"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/collections/education-and-outcomes-pathways-studies-eops",
+      "status": "CURRENT",
+      "evidence": "Last updated 11 January 2026; no stale signals found",
+      "newUrl": null,
+      "files": [
+        "collections/early-years/long-term-development-learning-and-wellbeing-studies.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/early-years/long-term-development-learning-and-wellbeing-studies.md",
+          "title": "Long-term development, learning and wellbeing studies",
+          "pageUrl": "https://www.data.gov.uk/collections/early-years/long-term-development-learning-and-wellbeing-studies"
+        }
+      ]
+    },
+    {
+      "url": "https://ons.metadata.works/browser/dataset/1378704",
+      "status": "CURRENT",
+      "evidence": "Version 1.1.0 published 14 Feb 2024, no stale signals detected",
+      "newUrl": null,
+      "files": [
+        "collections/early-years/long-term-development-learning-and-wellbeing-studies.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/early-years/long-term-development-learning-and-wellbeing-studies.md",
+          "title": "Long-term development, learning and wellbeing studies",
+          "pageUrl": "https://www.data.gov.uk/collections/early-years/long-term-development-learning-and-wellbeing-studies"
+        }
+      ]
+    },
+    {
+      "url": "https://growingupinscotland.org.uk/scottish-government-reports",
+      "status": "CURRENT",
+      "evidence": "No stale signals detected. URL does not contain 'enacted' suffix.",
+      "newUrl": null,
+      "files": [
+        "collections/early-years/long-term-development-learning-and-wellbeing-studies.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/early-years/long-term-development-learning-and-wellbeing-studies.md",
+          "title": "Long-term development, learning and wellbeing studies",
+          "pageUrl": "https://www.data.gov.uk/collections/early-years/long-term-development-learning-and-wellbeing-studies"
+        }
+      ]
+    },
+    {
+      "url": "https://datacatalogue.ukdataservice.ac.uk/series/series/200020#abstract",
+      "status": "CURRENT",
+      "evidence": "<quote>Long-term development, learning and wellbeing studies</quote>",
+      "newUrl": null,
+      "files": [
+        "collections/early-years/long-term-development-learning-and-wellbeing-studies.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/early-years/long-term-development-learning-and-wellbeing-studies.md",
+          "title": "Long-term development, learning and wellbeing studies",
+          "pageUrl": "https://www.data.gov.uk/collections/early-years/long-term-development-learning-and-wellbeing-studies"
+        }
+      ]
+    },
+    {
+      "url": "https://check-air-quality.service.gov.uk/",
+      "status": "CURRENT",
+      "evidence": "No stale signals detected",
+      "newUrl": null,
+      "files": [
+        "collections/environment/air-quality.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/environment/air-quality.md",
+          "title": "Air quality",
+          "pageUrl": "https://www.data.gov.uk/collections/environment/air-quality"
+        }
+      ]
+    },
+    {
+      "url": "https://get-air-pollution-data.service.gov.uk/",
+      "status": "CURRENT",
+      "evidence": "Beta service, no superseding indicators found",
+      "newUrl": null,
+      "files": [
+        "collections/environment/air-quality.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/environment/air-quality.md",
+          "title": "Air quality",
+          "pageUrl": "https://www.data.gov.uk/collections/environment/air-quality"
+        }
+      ]
+    },
+    {
+      "url": "https://www.metoffice.gov.uk/research/approach/collaboration/ukcp",
+      "status": "CURRENT",
+      "evidence": "The page title is 'UK Climate Projections (UKCP18)' and the URL is the active collaboration page under 'Our approach', with no indicators of being superseded or archived.",
+      "newUrl": null,
+      "files": [
+        "collections/environment/climate-projections.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/environment/climate-projections.md",
+          "title": "Climate projections",
+          "pageUrl": "https://www.data.gov.uk/collections/environment/climate-projections"
+        }
+      ]
+    },
+    {
+      "url": "https://check-for-flooding.service.gov.uk/alerts-and-warnings",
+      "status": "CURRENT",
+      "evidence": "Beta service, no superseded indicators",
+      "newUrl": null,
+      "files": [
+        "collections/environment/flood-alerts.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/environment/flood-alerts.md",
+          "title": "Flood alerts",
+          "pageUrl": "https://www.data.gov.uk/collections/environment/flood-alerts"
+        }
+      ]
+    },
+    {
+      "url": "https://data-forestry.opendata.arcgis.com/datasets/0682c7cb180e4abe9dee7e4d5cc35784_0/explore",
+      "status": "CURRENT",
+      "evidence": "National Forest Inventory England 2023",
+      "newUrl": null,
+      "files": [
+        "collections/environment/forest-and-woodlands.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/environment/forest-and-woodlands.md",
+          "title": "Forest and woodlands",
+          "pageUrl": "https://www.data.gov.uk/collections/environment/forest-and-woodlands"
+        }
+      ]
+    },
+    {
+      "url": "https://environment.data.gov.uk/dataset/692eaecf-d465-11e4-ac2e-f0def148f590",
+      "status": "CURRENT",
+      "evidence": "The page content describes the dataset as containing boundaries of landfill sites 'currently authorised' and mentions the system is 'currently being updated to be replaced', indicating the data is active and not superseded. No stale signals like 'superseded', 'replaced', or 'archived' are present in the text, and the URL does not contain '/enacted'.",
+      "newUrl": null,
+      "files": [
+        "collections/environment/landfill-sites.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/environment/landfill-sites.md",
+          "title": "Landfill sites",
+          "pageUrl": "https://www.data.gov.uk/collections/environment/landfill-sites"
+        }
+      ]
+    },
+    {
+      "url": "https://environment.data.gov.uk/dataset/13787b9a-26a4-4775-8523-806d13af58fc",
+      "status": "UNCLEAR",
+      "evidence": "",
+      "newUrl": null,
+      "files": [
+        "collections/environment/lidar.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/environment/lidar.md",
+          "title": "LIDAR mapping",
+          "pageUrl": "https://www.data.gov.uk/collections/environment/lidar"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/check-long-term-flood-risk",
+      "status": "CURRENT",
+      "evidence": "No stale signals detected",
+      "newUrl": null,
+      "files": [
+        "collections/environment/long-term-flood-risk.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/environment/long-term-flood-risk.md",
+          "title": "Long term flood risk",
+          "pageUrl": "https://www.data.gov.uk/collections/environment/long-term-flood-risk"
+        }
+      ]
+    },
+    {
+      "url": "https://map.sepa.org.uk/floodmaps",
+      "status": "CURRENT",
+      "evidence": "The page title is 'Flood Maps | SEPA - Flood Maps | SEPA' and the content describes the 'long term flood risk' service without any indicators of being superseded, replaced, or archived. The URL structure matches the expected current version format for SEPA flood maps.",
+      "newUrl": null,
+      "files": [
+        "collections/environment/long-term-flood-risk.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/environment/long-term-flood-risk.md",
+          "title": "Long term flood risk",
+          "pageUrl": "https://www.data.gov.uk/collections/environment/long-term-flood-risk"
+        }
+      ]
+    },
+    {
+      "url": "https://naturalresources.wales/splash?orig=%2fflooding%2fcheck-your-flood-risk-by-postcode%2f",
+      "status": "CURRENT",
+      "evidence": "",
+      "newUrl": null,
+      "files": [
+        "collections/environment/long-term-flood-risk.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/environment/long-term-flood-risk.md",
+          "title": "Long term flood risk",
+          "pageUrl": "https://www.data.gov.uk/collections/environment/long-term-flood-risk"
+        }
+      ]
+    },
+    {
+      "url": "https://www.nidirect.gov.uk/articles/check-risk-flooding-your-area",
+      "status": "CURRENT",
+      "evidence": "Page title 'Check the risk of flooding in your area' and content structure indicate active guidance without stale markers",
+      "newUrl": null,
+      "files": [
+        "collections/environment/long-term-flood-risk.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/environment/long-term-flood-risk.md",
+          "title": "Long term flood risk",
+          "pageUrl": "https://www.data.gov.uk/collections/environment/long-term-flood-risk"
+        }
+      ]
+    },
+    {
+      "url": "https://www.arcgis.com/apps/webappviewer/index.html?id=17cd53dfc524433980cc333726a56386",
+      "status": "CURRENT",
+      "evidence": "",
+      "newUrl": null,
+      "files": [
+        "collections/environment/main-rivers.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/environment/main-rivers.md",
+          "title": "Main rivers",
+          "pageUrl": "https://www.data.gov.uk/collections/environment/main-rivers"
+        }
+      ]
+    },
+    {
+      "url": "https://ncea.maps.arcgis.com/apps/instant/sidebar/index.html?appid=cf571f455b444e588aa94bbd22021cd3",
+      "status": "CURRENT",
+      "evidence": "<quote>",
+      "newUrl": null,
+      "files": [
+        "collections/environment/non-woodland-trees.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/environment/non-woodland-trees.md",
+          "title": "Non-woodland trees",
+          "pageUrl": "https://www.data.gov.uk/collections/environment/non-woodland-trees"
+        }
+      ]
+    },
+    {
+      "url": "https://environment.data.gov.uk/public-register/view/index",
+      "status": "CURRENT",
+      "evidence": "URL does not contain stale signals such as 'not the latest','superseded','replaced','archived','historic' and is not a '/enacted' page.",
+      "newUrl": null,
+      "files": [
+        "collections/environment/public-registers.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/environment/public-registers.md",
+          "title": "Environmental public registers",
+          "pageUrl": "https://www.data.gov.uk/collections/environment/public-registers"
+        }
+      ]
+    },
+    {
+      "url": "https://naturalengland-defra.opendata.arcgis.com/datasets/Defra::sites-of-special-scientific-interest-england/about",
+      "status": "CURRENT",
+      "evidence": "<quote>",
+      "newUrl": null,
+      "files": [
+        "collections/environment/sites-of-special-scientific-interest.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/environment/sites-of-special-scientific-interest.md",
+          "title": "Sites of Special Scientific Interest",
+          "pageUrl": "https://www.data.gov.uk/collections/environment/sites-of-special-scientific-interest"
+        }
+      ]
+    },
+    {
+      "url": "https://environment.data.gov.uk/water-quality",
+      "status": "CURRENT",
+      "evidence": "No stale signals detected",
+      "newUrl": null,
+      "files": [
+        "collections/environment/water-quality.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/environment/water-quality.md",
+          "title": "Water quality",
+          "pageUrl": "https://www.data.gov.uk/collections/environment/water-quality"
+        }
+      ]
+    },
+    {
+      "url": "https://www.metoffice.gov.uk",
+      "status": "CURRENT",
+      "evidence": "No stale signals detected",
+      "newUrl": null,
+      "files": [
+        "collections/environment/weather.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/environment/weather.md",
+          "title": "Weather",
+          "pageUrl": "https://www.data.gov.uk/collections/environment/weather"
+        }
+      ]
+    },
+    {
+      "url": "https://www.contractsfinder.service.gov.uk/Search",
+      "status": "CURRENT",
+      "evidence": "Beta service launched 26 February 2015, no superseding signals found",
+      "newUrl": null,
+      "files": [
+        "collections/government/contracts-finder.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/government/contracts-finder.md",
+          "title": "Contracts finder",
+          "pageUrl": "https://www.data.gov.uk/collections/government/contracts-finder"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/collections/council-tax-statistics",
+      "status": "CURRENT",
+      "evidence": "Last updated 25 March 2026; most recent document listed is 25 March 2026",
+      "newUrl": null,
+      "files": [
+        "collections/government/council-tax-statistics.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/government/council-tax-statistics.md",
+          "title": "Council tax statistics",
+          "pageUrl": "https://www.data.gov.uk/collections/government/council-tax-statistics"
+        }
+      ]
+    },
+    {
+      "url": "https://electionresults.parliament.uk/",
+      "status": "CURRENT",
+      "evidence": "This website provides result data for all general elections and by-elections to the House of Commons since the 2010 general election.",
+      "newUrl": null,
+      "files": [
+        "collections/government/election-results.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/government/election-results.md",
+          "title": "Election results",
+          "pageUrl": "https://www.data.gov.uk/collections/government/election-results"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/statistical-data-sets/live-tables-on-local-government-finance",
+      "status": "CURRENT",
+      "evidence": "Last updated 17 March 2026; no stale signals present",
+      "newUrl": null,
+      "files": [
+        "collections/government/local-government-finance.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/government/local-government-finance.md",
+          "title": "Local government finance",
+          "pageUrl": "https://www.data.gov.uk/collections/government/local-government-finance"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/service-standard-reports",
+      "status": "CURRENT",
+      "evidence": "No stale signals detected",
+      "newUrl": null,
+      "files": [
+        "collections/government/service-assessment-reports.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/government/service-assessment-reports.md",
+          "title": "Service assessment reports",
+          "pageUrl": "https://www.data.gov.uk/collections/government/service-assessment-reports"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/search/transparency-and-freedom-of-information-releases?content_store_document_type=transparency",
+      "status": "CURRENT",
+      "evidence": "URL matches GOV.UK transparency releases page, no stale signals detected",
+      "newUrl": null,
+      "files": [
+        "collections/government/transparency-data.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/government/transparency-data.md",
+          "title": "Transparency data",
+          "pageUrl": "https://www.data.gov.uk/collections/government/transparency-data"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ordnancesurvey.co.uk/products/os-gb-address",
+      "status": "CURRENT",
+      "evidence": "This product is updated daily",
+      "newUrl": null,
+      "files": [
+        "collections/land-and-property/addresses.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/land-and-property/addresses.md",
+          "title": "Addresses",
+          "pageUrl": "https://www.data.gov.uk/collections/land-and-property/addresses"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ordnancesurvey.co.uk/customers/public-sector/public-sector-geospatial-agreement",
+      "status": "CURRENT",
+      "evidence": "No stale signals detected",
+      "newUrl": null,
+      "files": [
+        "collections/land-and-property/addresses.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/land-and-property/addresses.md",
+          "title": "Addresses",
+          "pageUrl": "https://www.data.gov.uk/collections/land-and-property/addresses"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/statistical-data-sets/live-tables-on-dwelling-stock-including-vacants",
+      "status": "CURRENT",
+      "evidence": "Last updated 21 May 2026",
+      "newUrl": null,
+      "files": [
+        "collections/land-and-property/dwelling-stock.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/land-and-property/dwelling-stock.md",
+          "title": "Dwelling stock (including vacancies)",
+          "pageUrl": "https://www.data.gov.uk/collections/land-and-property/dwelling-stock"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/collections/energy-performance-of-buildings-certificates",
+      "status": "CURRENT",
+      "evidence": "Last updated 23 April 2026",
+      "newUrl": null,
+      "files": [
+        "collections/land-and-property/energy-performance-of-buildings.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/land-and-property/energy-performance-of-buildings.md",
+          "title": "Energy performance of buildings",
+          "pageUrl": "https://www.data.gov.uk/collections/land-and-property/energy-performance-of-buildings"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/collections/english-housing-survey-live-tables",
+      "status": "CURRENT",
+      "evidence": "Last updated 22 July 2025; no stale signals found",
+      "newUrl": null,
+      "files": [
+        "collections/land-and-property/english-housing-survey.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/land-and-property/english-housing-survey.md",
+          "title": "English Housing Survey",
+          "pageUrl": "https://www.data.gov.uk/collections/land-and-property/english-housing-survey"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/statistical-data-sets/fire-statistics-data-tables",
+      "status": "CURRENT",
+      "evidence": "Last updated 26 May 2026; no stale signals found",
+      "newUrl": null,
+      "files": [
+        "collections/land-and-property/fire-statistics.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/land-and-property/fire-statistics.md",
+          "title": "Fire statistics",
+          "pageUrl": "https://www.data.gov.uk/collections/land-and-property/fire-statistics"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/statistical-data-sets/live-tables-on-house-building",
+      "status": "CURRENT",
+      "evidence": "Last updated 19 March 2026",
+      "newUrl": null,
+      "files": [
+        "collections/land-and-property/housing-supply.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/land-and-property/housing-supply.md",
+          "title": "Housing supply",
+          "pageUrl": "https://www.data.gov.uk/collections/land-and-property/housing-supply"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/search-property-information-land-registry",
+      "status": "CURRENT",
+      "evidence": "No stale signals detected",
+      "newUrl": null,
+      "files": [
+        "collections/land-and-property/land-and-property-ownership.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/land-and-property/land-and-property-ownership.md",
+          "title": "Land and property ownership",
+          "pageUrl": "https://www.data.gov.uk/collections/land-and-property/land-and-property-ownership"
+        }
+      ]
+    },
+    {
+      "url": "https://use-land-property-data.service.gov.uk",
+      "status": "CURRENT",
+      "evidence": "No stale signals detected",
+      "newUrl": null,
+      "files": [
+        "collections/land-and-property/land-and-property-ownership.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/land-and-property/land-and-property-ownership.md",
+          "title": "Land and property ownership",
+          "pageUrl": "https://www.data.gov.uk/collections/land-and-property/land-and-property-ownership"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/guidance/national-polygon-service",
+      "status": "CURRENT",
+      "evidence": "Last updated 28 May 2020 — [See all updates](#full-publication-update-history)",
+      "newUrl": null,
+      "files": [
+        "collections/land-and-property/land-and-property-ownership.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/land-and-property/land-and-property-ownership.md",
+          "title": "Land and property ownership",
+          "pageUrl": "https://www.data.gov.uk/collections/land-and-property/land-and-property-ownership"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ros.gov.uk",
+      "status": "CURRENT",
+      "evidence": "URL does not contain stale signals and is not marked as superseded",
+      "newUrl": null,
+      "files": [
+        "collections/land-and-property/land-and-property-ownership.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/land-and-property/land-and-property-ownership.md",
+          "title": "Land and property ownership",
+          "pageUrl": "https://www.data.gov.uk/collections/land-and-property/land-and-property-ownership"
+        }
+      ]
+    },
+    {
+      "url": "https://www.planning.data.gov.uk",
+      "status": "CURRENT",
+      "evidence": "Beta service with no superseded indicators",
+      "newUrl": null,
+      "files": [
+        "collections/land-and-property/planning-data.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/land-and-property/planning-data.md",
+          "title": "Planning data",
+          "pageUrl": "https://www.data.gov.uk/collections/land-and-property/planning-data"
+        }
+      ]
+    },
+    {
+      "url": "https://landregistry.data.gov.uk/app/ppd",
+      "status": "CURRENT",
+      "evidence": "Application release: 2.3.2",
+      "newUrl": null,
+      "files": [
+        "collections/land-and-property/property-price-paid.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/land-and-property/property-price-paid.md",
+          "title": "Property price paid",
+          "pageUrl": "https://www.data.gov.uk/collections/land-and-property/property-price-paid"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/statistical-data-sets/live-tables-on-rents-lettings-and-tenancies",
+      "status": "CURRENT",
+      "evidence": "Last updated 4 December 2025",
+      "newUrl": null,
+      "files": [
+        "collections/land-and-property/rents-lettings-and-tenancies.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/land-and-property/rents-lettings-and-tenancies.md",
+          "title": "Rents, lettings and tenancies",
+          "pageUrl": "https://www.data.gov.uk/collections/land-and-property/rents-lettings-and-tenancies"
+        }
+      ]
+    },
+    {
+      "url": "https://landregistry.data.gov.uk/app/ukhpi/",
+      "status": "CURRENT",
+      "evidence": "No stale signals detected",
+      "newUrl": null,
+      "files": [
+        "collections/land-and-property/uk-house-prices.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/land-and-property/uk-house-prices.md",
+          "title": "UK house prices",
+          "pageUrl": "https://www.data.gov.uk/collections/land-and-property/uk-house-prices"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/bulletins/birthsummarytablesenglandandwales/2024refreshedpopulations",
+      "status": "SUPERSEDED",
+      "evidence": "This is not the latest release. View latest release: /peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/bulletins/birthsummarytablesenglandandwales/2025",
+      "newUrl": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/bulletins/birthsummarytablesenglandandwales/2025",
+      "files": [
+        "collections/people/births.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/people/births.md",
+          "title": "Births",
+          "pageUrl": "https://www.data.gov.uk/collections/people/births"
+        }
+      ]
+    },
+    {
+      "url": "https://www.compare-school-performance.service.gov.uk/",
+      "status": "CURRENT",
+      "evidence": "No stale signals detected",
+      "newUrl": null,
+      "files": [
+        "collections/people/compare-school-performance.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/people/compare-school-performance.md",
+          "title": "Compare school performance",
+          "pageUrl": "https://www.data.gov.uk/collections/people/compare-school-performance"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/collections/hmcts-management-information",
+      "status": "CURRENT",
+      "evidence": "Last updated 14 May 2026",
+      "newUrl": null,
+      "files": [
+        "collections/people/courts-management.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/people/courts-management.md",
+          "title": "Courts management",
+          "pageUrl": "https://www.data.gov.uk/collections/people/courts-management"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/collections/hmcts-management-information-modernised-services",
+      "status": "CURRENT",
+      "evidence": "Published 12 November 2025; Latest listed item is December 2025 (12 March 2026); No stale signals found",
+      "newUrl": null,
+      "files": [
+        "collections/people/courts-management.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/people/courts-management.md",
+          "title": "Courts management",
+          "pageUrl": "https://www.data.gov.uk/collections/people/courts-management"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/bulletins/deathsregistrationsummarytables/2024",
+      "status": "CURRENT",
+      "evidence": "This is the latest release.",
+      "newUrl": null,
+      "files": [
+        "collections/people/deaths.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/people/deaths.md",
+          "title": "Deaths",
+          "pageUrl": "https://www.data.gov.uk/collections/people/deaths"
+        }
+      ]
+    },
+    {
+      "url": "https://deprivation.communities.gov.uk/",
+      "status": "CURRENT",
+      "evidence": "Beta service label indicates new service, no superseding indicators found",
+      "newUrl": null,
+      "files": [
+        "collections/people/deprivation.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/people/deprivation.md",
+          "title": "Deprivation",
+          "pageUrl": "https://www.data.gov.uk/collections/people/deprivation"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.scot/collections/scottish-index-of-multiple-deprivation-2020/",
+      "status": "SUPERSEDED",
+      "evidence": "The Scottish Index of Multiple Deprivation 2020 has been revised as a result of a problem identified with the income domain ranks provided by the Department for Work and Pensions. This revision only affects the income domain ranks and overall SIMD ranks (referred to as SIMD 2020v2). SIMD 2020v2 ranks should now be used when carrying out any analyses.",
+      "newUrl": "https://www.gov.scot/collections/scottish-index-of-multiple-deprivation-2020v2/",
+      "files": [
+        "collections/people/deprivation.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/people/deprivation.md",
+          "title": "Deprivation",
+          "pageUrl": "https://www.data.gov.uk/collections/people/deprivation"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.wales/welsh-index-multiple-deprivation-2025-series",
+      "status": "CURRENT",
+      "evidence": "First published: 27 November 2025; Last updated: 11 December 2025; Today's date: 2026-06-07",
+      "newUrl": null,
+      "files": [
+        "collections/people/deprivation.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/people/deprivation.md",
+          "title": "Deprivation",
+          "pageUrl": "https://www.data.gov.uk/collections/people/deprivation"
+        }
+      ]
+    },
+    {
+      "url": "https://www.nisra.gov.uk/statistics/people-and-communities/deprivation",
+      "status": "CURRENT",
+      "evidence": "The page states 'The 2017 Multiple Deprivation Measures (NIMDM2017) replace the NIMDM 2010 as the official measure of deprivation in Northern Ireland' and lists NIMDM2017 as the primary measure, while listing 2010, 2005, and 2001 as historical measures with links to their own pages. No stale signals are present in the text.",
+      "newUrl": null,
+      "files": [
+        "collections/people/deprivation.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/people/deprivation.md",
+          "title": "Deprivation",
+          "pageUrl": "https://www.data.gov.uk/collections/people/deprivation"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/collections/family-food-statistics",
+      "status": "CURRENT",
+      "evidence": "Last updated 6 November 2025",
+      "newUrl": null,
+      "files": [
+        "collections/people/family-food-statistics.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/people/family-food-statistics.md",
+          "title": "Family food statistics",
+          "pageUrl": "https://www.data.gov.uk/collections/people/family-food-statistics"
+        }
+      ]
+    },
+    {
+      "url": "https://webarchive.nationalarchives.gov.uk/ukgwa/20130103031008/http://www.defra.gov.uk/statistics/foodfarm/food/familyfood/",
+      "status": "ARCHIVED",
+      "evidence": "UK Government Web Archive",
+      "newUrl": null,
+      "files": [
+        "collections/people/family-food-statistics.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/people/family-food-statistics.md",
+          "title": "Family food statistics",
+          "pageUrl": "https://www.data.gov.uk/collections/people/family-food-statistics"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/statistical-data-sets/live-tables-on-homelessness",
+      "status": "CURRENT",
+      "evidence": "Last updated 30 April 2026",
+      "newUrl": null,
+      "files": [
+        "collections/people/homelessness.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/people/homelessness.md",
+          "title": "Homelessness",
+          "pageUrl": "https://www.data.gov.uk/collections/people/homelessness"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/collections/immigration-statistics-quarterly-release",
+      "status": "CURRENT",
+      "evidence": "Last updated 21 May 2026; Documents list includes year ending March 2026 (21 May 2026) and December 2025 (26 February 2026), indicating active publication.",
+      "newUrl": null,
+      "files": [
+        "collections/people/immigration.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/people/immigration.md",
+          "title": "Immigration",
+          "pageUrl": "https://www.data.gov.uk/collections/people/immigration"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/statistical-data-sets/museums-and-galleries-monthly-visits",
+      "status": "CURRENT",
+      "evidence": "Last updated 28 May 2026",
+      "newUrl": null,
+      "files": [
+        "collections/people/museum-and-gallery-visits.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/people/museum-and-gallery-visits.md",
+          "title": "Museum and gallery visits",
+          "pageUrl": "https://www.data.gov.uk/collections/people/museum-and-gallery-visits"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/statistics/daily-visitors-to-dcms-sponsored-museums-and-galleries",
+      "status": "SUPERSEDED",
+      "evidence": "These experimental statistics show the number of daily visits to DCMS sponsored museums and galleries. For final visitor figures, refer to the monthly report.",
+      "newUrl": null,
+      "files": [
+        "collections/people/museum-and-gallery-visits.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/people/museum-and-gallery-visits.md",
+          "title": "Museum and gallery visits",
+          "pageUrl": "https://www.data.gov.uk/collections/people/museum-and-gallery-visits"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/statistical-data-sets/police-recorded-crime-and-outcomes-open-data-tables",
+      "status": "CURRENT",
+      "evidence": "Last updated 23 April 2026",
+      "newUrl": null,
+      "files": [
+        "collections/people/police-recorded-crime-and-outcomes.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/people/police-recorded-crime-and-outcomes.md",
+          "title": "Police recorded crime and outcomes",
+          "pageUrl": "https://www.data.gov.uk/collections/people/police-recorded-crime-and-outcomes"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates",
+      "status": "CURRENT",
+      "evidence": "No stale signals detected; latest release date shown is 27 November 2025, which is prior to today's date (2026-06-07) but no explicit superseding notice found in the provided text",
+      "newUrl": null,
+      "files": [
+        "collections/people/population-estimates.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/people/population-estimates.md",
+          "title": "Population estimates",
+          "pageUrl": "https://www.data.gov.uk/collections/people/population-estimates"
+        }
+      ]
+    },
+    {
+      "url": "https://ukhsa-dashboard.data.gov.uk/",
+      "status": "CURRENT",
+      "evidence": "The page content describes the UKHSA data dashboard as a current service with active sections for outbreaks, respiratory viruses, and other public health data, with no indicators of being superseded, archived, or replaced.",
+      "newUrl": null,
+      "files": [
+        "collections/people/public-health-dashboard.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/people/public-health-dashboard.md",
+          "title": "Public health dashboard",
+          "pageUrl": "https://www.data.gov.uk/collections/people/public-health-dashboard"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/collections/statistics-pupil-absence",
+      "status": "CURRENT",
+      "evidence": "Last updated 26 March 2026",
+      "newUrl": null,
+      "files": [
+        "collections/people/pupil-attendance.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/people/pupil-attendance.md",
+          "title": "Pupil attendance",
+          "pageUrl": "https://www.data.gov.uk/collections/people/pupil-attendance"
+        }
+      ]
+    },
+    {
+      "url": "https://explore-education-statistics.service.gov.uk",
+      "status": "CURRENT",
+      "evidence": "Beta label indicates new service, no stale signals found",
+      "newUrl": null,
+      "files": [
+        "collections/people/pupil-attendance.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/people/pupil-attendance.md",
+          "title": "Pupil attendance",
+          "pageUrl": "https://www.data.gov.uk/collections/people/pupil-attendance"
+        }
+      ]
+    },
+    {
+      "url": "https://social-mobility.data.gov.uk/",
+      "status": "CURRENT",
+      "evidence": "The page displays the 'State of the Nation 2025 report' and contains no stale signals such as 'superseded', 'replaced', or 'archived'. The URL does not contain '/enacted'.",
+      "newUrl": null,
+      "files": [
+        "collections/people/social-mobility.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/people/social-mobility.md",
+          "title": "Social mobility",
+          "pageUrl": "https://www.data.gov.uk/collections/people/social-mobility"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/collections/maintained-schools-and-academies-inspections-and-outcomes-official-statistics",
+      "status": "CURRENT",
+      "evidence": "Last updated 20 May 2026; Latest data includes releases from 11 March 2026 and 20 May 2026; No stale signals found",
+      "newUrl": null,
+      "files": [
+        "collections/people/state-funded-schools-inspections-and-outcomes.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/people/state-funded-schools-inspections-and-outcomes.md",
+          "title": "State-funded schools inspections and outcomes",
+          "pageUrl": "https://www.data.gov.uk/collections/people/state-funded-schools-inspections-and-outcomes"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/collections/statistics-vocational-qualifications",
+      "status": "CURRENT",
+      "evidence": "Last updated 5 March 2026; 2025 releases listed as current",
+      "newUrl": null,
+      "files": [
+        "collections/people/vocational-qualifications.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/people/vocational-qualifications.md",
+          "title": "Vocational qualifications",
+          "pageUrl": "https://www.data.gov.uk/collections/people/vocational-qualifications"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/statistical-data-sets/bus-statistics-data-tables",
+      "status": "CURRENT",
+      "evidence": "Last updated 24 March 2026",
+      "newUrl": null,
+      "files": [
+        "collections/transport/bus-statistics.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/transport/bus-statistics.md",
+          "title": "Bus statistics",
+          "pageUrl": "https://www.data.gov.uk/collections/transport/bus-statistics"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/collections/driving-tests-and-instructors-statistics",
+      "status": "CURRENT",
+      "evidence": "Last updated 1 January 2025; Data tables published 13 May 2026 and 4 December 2025; No stale signals found",
+      "newUrl": null,
+      "files": [
+        "collections/transport/driving-tests.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/transport/driving-tests.md",
+          "title": "Driving tests",
+          "pageUrl": "https://www.data.gov.uk/collections/transport/driving-tests"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/collections/uk-vessel-lists",
+      "status": "CURRENT",
+      "evidence": "Last updated 28 January 2022; Documents show 1 June 2026",
+      "newUrl": null,
+      "files": [
+        "collections/transport/fishing-vessels.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/transport/fishing-vessels.md",
+          "title": "Fishing vessels",
+          "pageUrl": "https://www.data.gov.uk/collections/transport/fishing-vessels"
+        }
+      ]
+    },
+    {
+      "url": "https://maps.dft.gov.uk/maritime-statistics/index.html",
+      "status": "CURRENT",
+      "evidence": "No stale signals detected",
+      "newUrl": null,
+      "files": [
+        "collections/transport/maritime-and-shipping.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/transport/maritime-and-shipping.md",
+          "title": "Maritime and shipping",
+          "pageUrl": "https://www.data.gov.uk/collections/transport/maritime-and-shipping"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/statistical-data-sets/mot-testing-data-for-great-britain",
+      "status": "CURRENT",
+      "evidence": "Last updated 30 October 2025",
+      "newUrl": null,
+      "files": [
+        "collections/transport/mot-results.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/transport/mot-results.md",
+          "title": "MOT test results",
+          "pageUrl": "https://www.data.gov.uk/collections/transport/mot-results"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/collections/national-travel-survey-statistics",
+      "status": "CURRENT",
+      "evidence": "Last updated 5 February 2026",
+      "newUrl": null,
+      "files": [
+        "collections/transport/national-travel-survey.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/transport/national-travel-survey.md",
+          "title": "National Travel Survey",
+          "pageUrl": "https://www.data.gov.uk/collections/transport/national-travel-survey"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/collections/road-network-size-and-condition",
+      "status": "CURRENT",
+      "evidence": "Last updated 21 January 2026",
+      "newUrl": null,
+      "files": [
+        "collections/transport/road-conditions.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/transport/road-conditions.md",
+          "title": "Road conditions",
+          "pageUrl": "https://www.data.gov.uk/collections/transport/road-conditions"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/statistical-data-sets/road-safety-open-data",
+      "status": "CURRENT",
+      "evidence": "Published 25 September 2025",
+      "newUrl": null,
+      "files": [
+        "collections/transport/road-safety.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/transport/road-safety.md",
+          "title": "Road safety",
+          "pageUrl": "https://www.data.gov.uk/collections/transport/road-safety"
+        }
+      ]
+    },
+    {
+      "url": "https://roadtraffic.dft.gov.uk",
+      "status": "CURRENT",
+      "evidence": "This website uses data published on 20 May 2026. The next data update is planned for summer 2027.",
+      "newUrl": null,
+      "files": [
+        "collections/transport/road-traffic.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/transport/road-traffic.md",
+          "title": "Road traffic",
+          "pageUrl": "https://www.data.gov.uk/collections/transport/road-traffic"
+        }
+      ]
+    },
+    {
+      "url": "https://connectivity-tool-lite.dft.gov.uk/index",
+      "status": "CURRENT",
+      "evidence": "Beta service with no superseding indicators",
+      "newUrl": null,
+      "files": [
+        "collections/transport/transport-connectivity.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/transport/transport-connectivity.md",
+          "title": "Transport connectivity",
+          "pageUrl": "https://www.data.gov.uk/collections/transport/transport-connectivity"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/guidance/connectivity-tool",
+      "status": "CURRENT",
+      "evidence": "Last updated 11 December 2025",
+      "newUrl": null,
+      "files": [
+        "collections/transport/transport-connectivity.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/transport/transport-connectivity.md",
+          "title": "Transport connectivity",
+          "pageUrl": "https://www.data.gov.uk/collections/transport/transport-connectivity"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/transport-connectivity-metric",
+      "status": "CURRENT",
+      "evidence": "Published 29 September 2025",
+      "newUrl": null,
+      "files": [
+        "collections/transport/transport-connectivity.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/transport/transport-connectivity.md",
+          "title": "Transport connectivity",
+          "pageUrl": "https://www.data.gov.uk/collections/transport/transport-connectivity"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government",
+      "status": "CURRENT",
+      "evidence": "Published 10 February 2025",
+      "newUrl": null,
+      "files": [
+        "data-manual/ai-and-data-driven-technologies.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/ai-and-data-driven-technologies.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/ai-and-data-driven-technologies"
+        }
+      ]
+    },
+    {
+      "url": "https://ai.gov.uk/knowledge-hub/",
+      "status": "CURRENT",
+      "evidence": "No stale signals detected",
+      "newUrl": null,
+      "files": [
+        "data-manual/ai-and-data-driven-technologies.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/ai-and-data-driven-technologies.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/ai-and-data-driven-technologies"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/collections/artificial-intelligence-resources-for-the-public-sector",
+      "status": "CURRENT",
+      "evidence": "Last updated 2 June 2025",
+      "newUrl": null,
+      "files": [
+        "data-manual/ai-and-data-driven-technologies.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/ai-and-data-driven-technologies.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/ai-and-data-driven-technologies"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/data-ethics-framework",
+      "status": "CURRENT",
+      "evidence": "Last updated 18 December 2025",
+      "newUrl": null,
+      "files": [
+        "data-manual/ai-and-data-driven-technologies.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/ai-and-data-driven-technologies.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/ai-and-data-driven-technologies"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/data-ethics-guidance/the-model-for-responsible-innovation",
+      "status": "CURRENT",
+      "evidence": "Published 30 January 2025",
+      "newUrl": null,
+      "files": [
+        "data-manual/ai-and-data-driven-technologies.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/ai-and-data-driven-technologies.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/ai-and-data-driven-technologies"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/ai-insights/ai-insights-using-ai-to-manage-the-digital-heap-html",
+      "status": "CURRENT",
+      "evidence": "Updated 13 March 2026",
+      "newUrl": null,
+      "files": [
+        "data-manual/ai-and-data-driven-technologies.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/ai-and-data-driven-technologies.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/ai-and-data-driven-technologies"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/guidance/gds-api-technical-and-data-standards",
+      "status": "CURRENT",
+      "evidence": "Last updated 19 July 2024",
+      "newUrl": null,
+      "files": [
+        "data-manual/apis-and-technical-guidance.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/apis-and-technical-guidance.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/apis-and-technical-guidance"
+        }
+      ]
+    },
+    {
+      "url": "http://api.gov.uk/",
+      "status": "CURRENT",
+      "evidence": "URL does not contain superseding indicators",
+      "newUrl": null,
+      "files": [
+        "data-manual/apis-and-technical-guidance.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/apis-and-technical-guidance.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/apis-and-technical-guidance"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/data-asset-management-policy-in-government",
+      "status": "CURRENT",
+      "evidence": "Published 27 May 2026",
+      "newUrl": null,
+      "files": [
+        "data-manual/data-management.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/data-management.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/data-management"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/identify-and-record-critical-data-assets",
+      "status": "CURRENT",
+      "evidence": "Last updated 16 April 2026",
+      "newUrl": null,
+      "files": [
+        "data-manual/data-management.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/data-management.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/data-management"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/record-metadata-to-describe-critical-data-assets",
+      "status": "CURRENT",
+      "evidence": "Published 16 April 2026",
+      "newUrl": null,
+      "files": [
+        "data-manual/data-management.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/data-management.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/data-management"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/data-ownership-in-government",
+      "status": "CURRENT",
+      "evidence": "Published 16 April 2026",
+      "newUrl": null,
+      "files": [
+        "data-manual/data-management.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/data-management.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/data-management"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/information-asset-owner-role-guidance",
+      "status": "CURRENT",
+      "evidence": "Last updated 1 October 2025",
+      "newUrl": null,
+      "files": [
+        "data-manual/data-management.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/data-management.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/data-management"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/the-government-data-quality-framework",
+      "status": "CURRENT",
+      "evidence": "Published 3 December 2020",
+      "newUrl": null,
+      "files": [
+        "data-manual/data-management.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/data-management.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/data-management"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/implementing-a-data-quality-action-plan",
+      "status": "CURRENT",
+      "evidence": "Last updated 16 April 2026",
+      "newUrl": null,
+      "files": [
+        "data-manual/data-management.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/data-management.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/data-management"
+        }
+      ]
+    },
+    {
+      "url": "https://ddat-capability-framework.service.gov.uk/",
+      "status": "CURRENT",
+      "evidence": "Last updated 29 May 2026",
+      "newUrl": null,
+      "files": [
+        "data-manual/data-management.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/data-management.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/data-management"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/collections/data-maturity-assessment-for-government",
+      "status": "CURRENT",
+      "evidence": "Last updated 17 February 2025",
+      "newUrl": null,
+      "files": [
+        "data-manual/data-management.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/data-management.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/data-management"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/guidance/choose-tools-and-infrastructure-to-make-better-use-of-your-data",
+      "status": "CURRENT",
+      "evidence": "Published 1 July 2019, no stale signals found",
+      "newUrl": null,
+      "files": [
+        "data-manual/data-management.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/data-management.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/data-management"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/guidance/manage-your-data-for-access-and-reuse",
+      "status": "CURRENT",
+      "evidence": "Published 27 November 2020; no stale signals found",
+      "newUrl": null,
+      "files": [
+        "data-manual/data-management.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/data-management.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/data-management"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/data-protection",
+      "status": "CURRENT",
+      "evidence": "No stale signals detected",
+      "newUrl": null,
+      "files": [
+        "data-manual/data-protection-and-privacy.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/data-protection-and-privacy.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/data-protection-and-privacy"
+        }
+      ]
+    },
+    {
+      "url": "https://www.legislation.gov.uk/ukpga/2018/12/contents/enacted",
+      "status": "CURRENT",
+      "evidence": "This is the original version (as it was originally enacted).",
+      "newUrl": null,
+      "files": [
+        "data-manual/data-protection-and-privacy.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/data-protection-and-privacy.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/data-protection-and-privacy"
+        }
+      ]
+    },
+    {
+      "url": "https://www.legislation.gov.uk/eur/2016/679/contents",
+      "status": "CURRENT",
+      "evidence": "Latest available (Revised)",
+      "newUrl": null,
+      "files": [
+        "data-manual/data-protection-and-privacy.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/data-protection-and-privacy.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/data-protection-and-privacy"
+        }
+      ]
+    },
+    {
+      "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/",
+      "status": "CURRENT",
+      "evidence": "URL does not contain stale signals (not the latest, superseded, replaced, archived, historic) and does not match the pattern of a superseded Legislation.gov.uk /enacted page.",
+      "newUrl": null,
+      "files": [
+        "data-manual/data-protection-and-privacy.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/data-protection-and-privacy.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/data-protection-and-privacy"
+        }
+      ]
+    },
+    {
+      "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/data-protection-impact-assessments-dpias/",
+      "status": "CURRENT",
+      "evidence": "The text states 'this guidance is under review and may be subject to change' and 'We will keep this guidance under review and update it as and when any aspect of your obligations or our approach changes', indicating it is the active version despite the review status. No explicit 'superseded', 'replaced', or 'archived' markers are present in the provided text.",
+      "newUrl": null,
+      "files": [
+        "data-manual/data-protection-and-privacy.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/data-protection-and-privacy.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/data-protection-and-privacy"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/data-sharing-governance-framework/data-sharing-governance-framework",
+      "status": "CURRENT",
+      "evidence": "Published 23 May 2022",
+      "newUrl": null,
+      "files": [
+        "data-manual/data-sharing.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/data-sharing.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/data-sharing"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/guidance/record-information-about-data-sets-you-share-with-others",
+      "status": "CURRENT",
+      "evidence": "Published 7 August 2020, no stale signals found",
+      "newUrl": null,
+      "files": [
+        "data-manual/data-sharing.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/data-sharing.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/data-sharing"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/guidance/publish-reference-data-for-use-across-government",
+      "status": "CURRENT",
+      "evidence": "Published 11 March 2021, no stale signals found",
+      "newUrl": null,
+      "files": [
+        "data-manual/data-sharing.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/data-sharing.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/data-sharing"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/guidance/using-csv-file-format",
+      "status": "CURRENT",
+      "evidence": "Published 12 March 2021",
+      "newUrl": null,
+      "files": [
+        "data-manual/data-sharing.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/data-sharing.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/data-sharing"
+        }
+      ]
+    },
+    {
+      "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-sharing/data-sharing-a-code-of-practice/",
+      "status": "SUPERSEDED",
+      "evidence": "Due to the Data (Use and Access) Act coming into law on 19 June 2025, this guidance is under review and may be subject to change.",
+      "newUrl": null,
+      "files": [
+        "data-manual/data-sharing.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/data-sharing.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/data-sharing"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/guidance/data-protection-how-we-collect-and-share-research-data",
+      "status": "CURRENT",
+      "evidence": "Last updated 11 September 2025",
+      "newUrl": null,
+      "files": [
+        "data-manual/data-sharing.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/data-sharing.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/data-sharing"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/requesting-hmrc-data-guidance-for-public-bodies/how-to-request-data-from-hmrc",
+      "status": "CURRENT",
+      "evidence": "Updated 2 March 2026",
+      "newUrl": null,
+      "files": [
+        "data-manual/data-sharing.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/data-sharing.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/data-sharing"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/collections/open-standards-for-government-data-and-technology",
+      "status": "CURRENT",
+      "evidence": "Last updated 22 April 2026",
+      "newUrl": null,
+      "files": [
+        "data-manual/data-standards.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/data-standards.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/data-standards"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/collections/data-standards-authority",
+      "status": "CURRENT",
+      "evidence": "Last updated 25 October 2023; no stale signals found",
+      "newUrl": null,
+      "files": [
+        "data-manual/data-standards.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/data-standards.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/data-standards"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ons.gov.uk/aboutus/transparencyandgovernance/datastrategy/datastandards",
+      "status": "CURRENT",
+      "evidence": "The page lists 'Data Standards' as the current topic with a table of contents and does not contain any stale signals such as 'not the latest', 'superseded', 'replaced', 'archived', or 'historic'.",
+      "newUrl": null,
+      "files": [
+        "data-manual/data-standards.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/data-standards.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/data-standards"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/uk-geospatial-data-standards-register/national-geospatial-data-standards-register",
+      "status": "CURRENT",
+      "evidence": "Updated 15 April 2024",
+      "newUrl": null,
+      "files": [
+        "data-manual/data-standards.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/data-standards.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/data-standards"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/service-manual",
+      "status": "CURRENT",
+      "evidence": "No stale signals detected",
+      "newUrl": null,
+      "files": [
+        "data-manual/general-guidance.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/general-guidance.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/general-guidance"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/guidance/the-technology-code-of-practice",
+      "status": "CURRENT",
+      "evidence": "Last updated 7 July 2025",
+      "newUrl": null,
+      "files": [
+        "data-manual/general-guidance.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/general-guidance.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/general-guidance"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/guidance/make-better-use-of-data",
+      "status": "CURRENT",
+      "evidence": "Last updated 24 March 2026",
+      "newUrl": null,
+      "files": [
+        "data-manual/general-guidance.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/general-guidance.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/general-guidance"
+        }
+      ]
+    },
+    {
+      "url": "https://analysisfunction.civilservice.gov.uk/",
+      "status": "CURRENT",
+      "evidence": "No stale signals detected",
+      "newUrl": null,
+      "files": [
+        "data-manual/general-guidance.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/general-guidance.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/general-guidance"
+        }
+      ]
+    },
+    {
+      "url": "https://mailchi.mp/dsit.gov.uk/data-newsletter",
+      "status": "CURRENT",
+      "evidence": "",
+      "newUrl": null,
+      "files": [
+        "data-manual/join-a-data-community.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/join-a-data-community.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/join-a-data-community"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/news/introducing-the-government-data-quality-community",
+      "status": "CURRENT",
+      "evidence": "Published 5 September 2024, no stale signals found",
+      "newUrl": null,
+      "files": [
+        "data-manual/join-a-data-community.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/join-a-data-community.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/join-a-data-community"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/service-manual/communities/data-science-community",
+      "status": "CURRENT",
+      "evidence": "No stale signals detected",
+      "newUrl": null,
+      "files": [
+        "data-manual/join-a-data-community.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/join-a-data-community.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/join-a-data-community"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/service-manual/communities/artificial-intelligence-community",
+      "status": "CURRENT",
+      "evidence": "Last updated 25 June 2025",
+      "newUrl": null,
+      "files": [
+        "data-manual/join-a-data-community.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/join-a-data-community.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/join-a-data-community"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/service-manual/communities/ai-for-government-knowledge-information-management-community",
+      "status": "CURRENT",
+      "evidence": "Published 21 March 2025; no stale signals detected",
+      "newUrl": null,
+      "files": [
+        "data-manual/join-a-data-community.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/join-a-data-community.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/join-a-data-community"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/service-manual/communities/data-and-artificial-intelligence-ethics-community",
+      "status": "CURRENT",
+      "evidence": "Published 18 June 2024; no stale signals found",
+      "newUrl": null,
+      "files": [
+        "data-manual/join-a-data-community.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/join-a-data-community.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/join-a-data-community"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/service-manual/communities/data-engineering-community",
+      "status": "CURRENT",
+      "evidence": "Published 6 July 2021",
+      "newUrl": null,
+      "files": [
+        "data-manual/join-a-data-community.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/join-a-data-community.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/join-a-data-community"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/service-manual/communities/application-programming-interface-community",
+      "status": "CURRENT",
+      "evidence": "Published 21 March 2025",
+      "newUrl": null,
+      "files": [
+        "data-manual/join-a-data-community.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/join-a-data-community.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/join-a-data-community"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/service-manual/communities/generative-ai-security-community",
+      "status": "CURRENT",
+      "evidence": "Published 21 March 2025; no stale signals found",
+      "newUrl": null,
+      "files": [
+        "data-manual/join-a-data-community.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/join-a-data-community.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/join-a-data-community"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/service-manual/communities",
+      "status": "CURRENT",
+      "evidence": "No stale signals detected",
+      "newUrl": null,
+      "files": [
+        "data-manual/join-a-data-community.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/join-a-data-community.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/join-a-data-community"
+        }
+      ]
+    },
+    {
+      "url": "https://www.security.gov.uk/",
+      "status": "CURRENT",
+      "evidence": "Beta label present, no stale signals found",
+      "newUrl": null,
+      "files": [
+        "data-manual/security.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/security.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/security"
+        }
+      ]
+    },
+    {
+      "url": "https://www.security.gov.uk/policy-and-guidance/secure-by-design/",
+      "status": "CURRENT",
+      "evidence": "Beta label present, no stale signals detected",
+      "newUrl": null,
+      "files": [
+        "data-manual/security.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/security.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/security"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ncsc.gov.uk/",
+      "status": "CURRENT",
+      "evidence": "The page title is 'The National Cyber Security Centre' and the content lists current advice sections, products, and services without any indicators of being superseded, archived, or historic.",
+      "newUrl": null,
+      "files": [
+        "data-manual/security.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/security.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/security"
+        }
+      ]
+    },
+    {
+      "url": "https://www.ncsc.gov.uk/collection/risk-management",
+      "status": "CURRENT",
+      "evidence": "URL structure matches current NCSC advice & guidance pattern, no stale signals detected",
+      "newUrl": null,
+      "files": [
+        "data-manual/security.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/security.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/security"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/service-manual/technology/securing-your-information",
+      "status": "CURRENT",
+      "evidence": "No stale signals detected",
+      "newUrl": null,
+      "files": [
+        "data-manual/security.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/security.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/security"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/guidance/principles-for-securing-personal-data-in-government-services",
+      "status": "CURRENT",
+      "evidence": "Published 25 June 2025",
+      "newUrl": null,
+      "files": [
+        "data-manual/security.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/security.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/security"
+        }
+      ]
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/a-blueprint-for-modern-digital-government/a-blueprint-for-modern-digital-government-html",
+      "status": "CURRENT",
+      "evidence": "Published 21 January 2025",
+      "newUrl": null,
+      "files": [
+        "data-manual/who-this-manual-is-for.md"
+      ],
+      "titles": [
+        {
+          "file": "data-manual/who-this-manual-is-for.md",
+          "title": null,
+          "pageUrl": "https://www.data.gov.uk/data-manual/who-this-manual-is-for"
+        }
+      ]
+    }
+  ]
+}

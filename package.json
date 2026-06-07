@@ -1,0 +1,16 @@
+{
+  "name": "datagovuk-links",
+  "private": true,
+  "dependencies": {
+    "gray-matter": "^4.0.3",
+    "json5": "^2.2.3",
+    "nunjucks": "^3.2.4",
+    "playwright": "^1.60.0",
+    "turndown": "^7.2.4"
+  },
+  "scripts": {
+    "start": "node scripts/link-checker.js && npm run make-report",
+    "no-http": "node scripts/link-checker.js --no-http && npm run make-report",
+    "make-report": "node scripts/generate-html-report.js"
+  }
+}

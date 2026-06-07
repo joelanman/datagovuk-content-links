@@ -1,0 +1,3 @@
+[submodule "datagovuk_find"]
+	path = datagovuk_find
+	url = git@github.com:alphagov/datagovuk_find.git

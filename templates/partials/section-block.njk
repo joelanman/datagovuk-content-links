@@ -1,0 +1,29 @@
+{%- macro sectionBlock(title, entries, collections) -%}
+<details class="section-group">
+  <summary class="section-title">{{ title }} <span class="count">{{ entries.length }}</span></summary>
+  {% if entries.length === 0 %}
+    <p class="empty">None</p>
+  {% else %}
+    {% for collection in collections %}
+      <details class="collection-group">
+        <summary class="collection-title">{{ collection.collectionTitle }} <span class="collection-count">{{ collection.total }}</span></summary>
+        {% for page in collection.pages %}
+          <div class="page-group">
+            <div class="page-title">
+              {% if page.pageUrl %}
+                <a href="{{ page.pageUrl }}" target="_blank" rel="noopener">{{ page.pageTitle }}</a>
+              {% else %}
+                {{ page.pageTitle }}
+              {% endif %}
+              <span class="page-item-count">{{ page.items.length }}</span>
+            </div>
+            {% for item in page.items %}
+              {% include "partials/item-row.njk" %}
+            {% endfor %}
+          </div>
+        {% endfor %}
+      </details>
+    {% endfor %}
+  {% endif %}
+</details>
+{%- endmacro -%}
