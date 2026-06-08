@@ -125,21 +125,8 @@ for (const entry of report.broken || []) {
 }
 
 for (const entry of report.redirects || []) {
-  const chain = entry.chain || [];
-  entry.isLoop = chain.length >= 2
-    && chain[0].to === entry.finalUrl
-    && chain.some(step => step.status >= 300);
-  entry.chainSteps = chain
-    .map(step => `${step.status} → ${step.to.slice(0, 80)}`)
-    .join("<br>↳&nbsp;");
-  const finalStatus = chain.length > 0
-    ? chain[chain.length - 1].status
-    : (entry.finalUrl === entry.url ? entry.status : 200);
-  [entry.chainFinalClass, entry.chainFinalLabel] = badgeParts(finalStatus);
-  const headerStatus = entry.finalUrl === entry.url && entry.chain.length === 0
-    ? entry.status
-    : 301;
-  [entry.badgeClass, entry.badgeLabel] = badgeParts(headerStatus);
+  [entry.badgeClass, entry.badgeLabel] = badgeParts(301);
+  [entry.finalBadgeClass, entry.finalBadgeLabel] = badgeParts(entry.status);
 }
 
 for (const entry of report.llmResults || []) {

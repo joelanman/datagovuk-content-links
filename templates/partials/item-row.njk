@@ -1,10 +1,6 @@
 <div class="item">
   <div class="item-header">
-    {% if type === "redirect" and item.isLoop %}
-      <span class="badge badge-red">Loop</span>
-    {% else %}
-      <span class="badge {{ item.badgeClass }}">{{ item.badgeLabel }}</span>
-    {% endif %}
+    <span class="badge {{ item.badgeClass }}">{{ item.badgeLabel }}</span>
     <a href="{{ item.url }}" class="url" target="_blank" rel="noopener">{{ item.url }}</a>
   </div>
 
@@ -13,8 +9,7 @@
   {% endif %}
 
   {% if type === "redirect" %}
-    <div class="item-detail">↳ {{ item.chainSteps or "redirect" }}</div>
-    <div class="item-detail">Final: <span class="badge {{ item.chainFinalClass }}">{{ item.chainFinalLabel }}</span> {{ item.finalUrl }}</div>
+    <div class="item-detail">↳ <span class="badge {{ item.finalBadgeClass }}">{{ item.finalBadgeLabel }}</span> <a href="{{ item.finalUrl }}" target="_blank" rel="noopener">{{ item.finalUrl }}</a></div>
   {% endif %}
 
   {% if type === "stale" %}

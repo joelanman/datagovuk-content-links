@@ -1,4 +1,4 @@
-{%- macro sectionBlock(title, entries, collections) -%}
+{%- macro sectionBlock(title, entries, collections, type) -%}
 <details class="section-group">
   <summary class="section-title">{{ title }} <span class="count">{{ entries.length }}</span></summary>
   {% if entries.length === 0 %}

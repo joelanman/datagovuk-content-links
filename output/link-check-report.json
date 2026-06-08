@@ -24,7 +24,8 @@
           "title": "Child height and weight",
           "pageUrl": "https://www.data.gov.uk/collections/early-years/child-height-and-weight"
         }
-      ]
+      ],
+      "status": 200
     },
     {
       "url": "https://reports.ofsted.gov.uk",
@@ -35,7 +36,8 @@
           "title": "Childcare providers",
           "pageUrl": "https://www.data.gov.uk/collections/early-years/childcare-providers"
         }
-      ]
+      ],
+      "status": 200
     },
     {
       "url": "https://www.gov.uk/government/collections/vaccine-uptake#cover-of-vaccination-evaluated-rapidly-programme",
@@ -46,7 +48,8 @@
           "title": "Childhood vaccinations",
           "pageUrl": "https://www.data.gov.uk/collections/early-years/childhood-vaccinations"
         }
-      ]
+      ],
+      "status": 200
     },
     {
       "url": "https://www.gov.uk/government/collections/child-and-maternal-health-statistics#child-development-outcomes-at-2-to-2-and-a-half-years",
@@ -57,7 +60,8 @@
           "title": "Early years development review",
           "pageUrl": "https://www.data.gov.uk/collections/early-years/early-years-development-review"
         }
-      ]
+      ],
+      "status": 200
     },
     {
       "url": "https://datacatalogue.ukdataservice.ac.uk/series/series/200020#abstract",
@@ -68,7 +72,8 @@
           "title": "Long-term development, learning and wellbeing studies",
           "pageUrl": "https://www.data.gov.uk/collections/early-years/long-term-development-learning-and-wellbeing-studies"
         }
-      ]
+      ],
+      "status": 200
     },
     {
       "url": "https://www.metoffice.gov.uk",
@@ -79,7 +84,8 @@
           "title": "Weather",
           "pageUrl": "https://www.data.gov.uk/collections/environment/weather"
         }
-      ]
+      ],
+      "status": 200
     },
     {
       "url": "https://www.planning.data.gov.uk",
@@ -90,7 +96,8 @@
           "title": "Planning data",
           "pageUrl": "https://www.data.gov.uk/collections/land-and-property/planning-data"
         }
-      ]
+      ],
+      "status": 200
     },
     {
       "url": "https://landregistry.data.gov.uk/app/ppd",
@@ -101,7 +108,8 @@
           "title": "Property price paid",
           "pageUrl": "https://www.data.gov.uk/collections/land-and-property/property-price-paid"
         }
-      ]
+      ],
+      "status": 200
     },
     {
       "url": "https://www.nisra.gov.uk/statistics/people-and-communities/deprivation",
@@ -112,7 +120,8 @@
           "title": "Deprivation",
           "pageUrl": "https://www.data.gov.uk/collections/people/deprivation"
         }
-      ]
+      ],
+      "status": 200
     },
     {
       "url": "https://explore-education-statistics.service.gov.uk",
@@ -123,7 +132,8 @@
           "title": "Pupil attendance",
           "pageUrl": "https://www.data.gov.uk/collections/people/pupil-attendance"
         }
-      ]
+      ],
+      "status": 200
     },
     {
       "url": "https://roadtraffic.dft.gov.uk",
@@ -134,7 +144,8 @@
           "title": "Road traffic",
           "pageUrl": "https://www.data.gov.uk/collections/transport/road-traffic"
         }
-      ]
+      ],
+      "status": 200
     },
     {
       "url": "http://api.gov.uk/",
@@ -145,7 +156,8 @@
           "title": null,
           "pageUrl": "https://www.data.gov.uk/data-manual/apis-and-technical-guidance"
         }
-      ]
+      ],
+      "status": 200
     },
     {
       "url": "https://www.gov.uk/government/publications/implementing-a-data-quality-action-plan",
@@ -156,7 +168,8 @@
           "title": null,
           "pageUrl": "https://www.data.gov.uk/data-manual/data-management"
         }
-      ]
+      ],
+      "status": 200
     }
   ],
   "llmResults": [
@@ -1529,7 +1542,7 @@
     {
       "url": "https://www.gov.uk/guidance/national-polygon-service",
       "status": "CURRENT",
-      "evidence": "Last updated 28 May 2020 — [See all updates](#full-publication-update-history)",
+      "evidence": "Last updated 28 May 2020 \u2014 [See all updates](#full-publication-update-history)",
       "newUrl": null,
       "files": [
         "collections/land-and-property/land-and-property-ownership.md"
