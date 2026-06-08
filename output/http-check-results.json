@@ -1,1286 +1,1286 @@
 {
-  "checkedAt": "2026-06-08T21:53:23.396Z",
-  "summary": {
-    "total": 182,
-    "ok": 168,
-    "redirected": 13,
-    "blocked": 0,
-    "broken": 1
-  },
-  "results": [
-    {
-      "url": "https://www.bankofengland.co.uk/boeapps/database/Bank-Rate.asp",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://ratings.food.gov.uk/",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://register-of-charities.charitycommission.gov.uk/en/charity-search",
-      "status": 502,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/collections/commodity-prices",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/collections/electricity-statistics",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/collections/quarterly-energy-prices",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/statistical-data-sets/oil-and-petroleum-products-monthly-statistics",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.ons.gov.uk/economy/inflationandpriceindices",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://publichealthscotland.scot/publications/show-all-releases?id=20566",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://phw.nhs.wales/topic/child-measurement-programme/#reports",
-      "status": 200,
-      "finalUrl": "https://phw.nhs.wales/topic/child-measurement-programme/",
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://find-and-update.company-information.service.gov.uk/",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/statistics/uk-trade-in-numbers/uk-trade-in-numbers-web-version",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://reports.ofsted.gov.uk",
-      "status": 200,
-      "finalUrl": "https://reports.ofsted.gov.uk/",
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://digital.nhs.uk/data-and-information/publications/statistical/national-child-measurement-programme",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://ukhsa-dashboard.data.gov.uk/cover/childhood-vaccinations",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.health-ni.gov.uk/articles/health-review-statistics-pre-school-children",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://publichealthscotland.scot/publications/show-all-releases?id=20562",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://api.education.gov.uk/statistics/docs/",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://phw.nhs.wales/knowledge-article/cover-national-childhood-immunisation-uptake-data/",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://explore-education-statistics.service.gov.uk/find-statistics/childcare-and-early-years-provider-survey/releases",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.education-ni.gov.uk/topics/statistics-education",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://ons.metadata.works/browser/dataset/1378704",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/collections/early-years-and-childcare-statistics",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://ukhsa-dashboard.data.gov.uk/",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.scot/collections/early-learning-and-childcare-statistics/",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/bulletins/birthsummarytablesenglandandwales/2024refreshedpopulations",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://datacatalogue.ukdataservice.ac.uk/series/series/200020#abstract",
-      "status": 200,
-      "finalUrl": "https://datacatalogue.ukdataservice.ac.uk/series/series/200020",
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://publichealthscotland.scot/publications/show-all-releases?id=20569",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://check-air-quality.service.gov.uk/",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://growingupinscotland.org.uk/scottish-government-reports",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://get-air-pollution-data.service.gov.uk/",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.metoffice.gov.uk/research/approach/collaboration/ukcp",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://phw.nhs.wales/",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://check-for-flooding.service.gov.uk/alerts-and-warnings",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://map.sepa.org.uk/floodmaps",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.nidirect.gov.uk/articles/check-risk-flooding-your-area",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.opendata.nhs.scot/dataset/primary-1-body-mass-index-bmi-statistics",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://explore-education-statistics.service.gov.uk/find-statistics?themeId=e6e31160-fe79-4556-f3a9-08d86094b9e8&sortBy=newest",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://naturalresources.wales/splash?orig=%2fflooding%2fcheck-your-flood-risk-by-postcode%2f",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/browse/childcare-parenting/childcare",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.arcgis.com/apps/webappviewer/index.html?id=17cd53dfc524433980cc333726a56386",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.metoffice.gov.uk",
-      "status": 200,
-      "finalUrl": "https://www.metoffice.gov.uk/",
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.scot/collections/scottish-index-of-multiple-deprivation-2020/",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://electionresults.parliament.uk/",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.ros.gov.uk",
-      "status": 200,
-      "finalUrl": "https://www.ros.gov.uk/",
-      "error": null,
-      "viaBrowser": true
-    },
-    {
-      "url": "https://www.planning.data.gov.uk",
-      "status": 200,
-      "finalUrl": "https://www.planning.data.gov.uk/",
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.ordnancesurvey.co.uk/products/os-gb-address",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://data-forestry.opendata.arcgis.com/datasets/0682c7cb180e4abe9dee7e4d5cc35784_0/explore",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.contractsfinder.service.gov.uk/Search",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://explore-education-statistics.service.gov.uk",
-      "status": 200,
-      "finalUrl": "https://explore-education-statistics.service.gov.uk/",
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://ncea.maps.arcgis.com/apps/instant/sidebar/index.html?appid=cf571f455b444e588aa94bbd22021cd3",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/bulletins/deathsregistrationsummarytables/2024",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://deprivation.communities.gov.uk/",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://naturalengland-defra.opendata.arcgis.com/datasets/Defra::sites-of-special-scientific-interest-england/about",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://webarchive.nationalarchives.gov.uk/ukgwa/20130103031008/http://www.defra.gov.uk/statistics/foodfarm/food/familyfood/",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://social-mobility.data.gov.uk/",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/collections/vaccine-uptake#cover-of-vaccination-evaluated-rapidly-programme",
-      "status": 200,
-      "finalUrl": "https://www.gov.uk/government/collections/vaccine-uptake",
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.ordnancesurvey.co.uk/customers/public-sector/public-sector-geospatial-agreement",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://ai.gov.uk/knowledge-hub/",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://connectivity-tool-lite.dft.gov.uk/index",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://maps.dft.gov.uk/maritime-statistics/index.html",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.legislation.gov.uk/ukpga/2018/12/contents/enacted",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.publichealth.hscni.net/publications?keys=statistical+profile+of+children%27s+health",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://ddat-capability-framework.service.gov.uk/",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://roadtraffic.dft.gov.uk",
-      "status": 200,
-      "finalUrl": "https://roadtraffic.dft.gov.uk/",
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://publichealthwales.shinyapps.io/ChildMeasurementProgrammeDashboard/",
-      "status": 202,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.nisra.gov.uk/statistics/people-and-communities/deprivation",
-      "status": 200,
-      "finalUrl": "https://www.nisra.gov.uk/statistics/people-and-communities/deprivation-and-poverty",
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://landregistry.data.gov.uk/app/ppd",
-      "status": 200,
-      "finalUrl": "http://landregistry.data.gov.uk/app/ppd/",
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.ncsc.gov.uk/",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://scotland.shinyapps.io/phs-vaccination-surveillance/",
-      "status": 202,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.opendata.nhs.scot/dataset/childhood-immunisation-statistics",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "http://api.gov.uk/",
-      "status": 200,
-      "finalUrl": "https://www.api.gov.uk/",
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.legislation.gov.uk/eur/2016/679/contents",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/collections/child-and-maternal-health-statistics#child-development-outcomes-at-2-to-2-and-a-half-years",
-      "status": 200,
-      "finalUrl": "https://www.gov.uk/government/collections/child-and-maternal-health-statistics",
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.publichealth.hscni.net/publications/annual-immunisation-and-vaccine-preventable-diseases-reports",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://analysisfunction.civilservice.gov.uk/",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.ons.gov.uk/aboutus/transparencyandgovernance/datastrategy/datastandards",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://landregistry.data.gov.uk/app/ukhpi/",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.ncsc.gov.uk/collection/risk-management",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/data-protection-impact-assessments-dpias/",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://mailchi.mp/dsit.gov.uk/data-newsletter",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.wales/statistics-and-research?keywords=&field_policy_areas%5B35%5D=35&field_stats_research_type%5B1%5D=1&All=All&published_after=&published_before=",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://fingertips.phe.org.uk/static-reports/obesity-physical-activity-nutrition/national-child-measurement-programme-2024-2025-academic-year.html",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/collections/education-and-outcomes-pathways-studies-eops",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.opendata.nhs.scot/group/early-child-development",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.compare-school-performance.service.gov.uk/",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/check-long-term-flood-risk",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://children2020s.ipsos.com/",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/collections/council-tax-statistics",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://fingertips.phe.org.uk/static-reports/health-trends-in-england/England/overview.html",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://use-land-property-data.service.gov.uk",
-      "status": 200,
-      "finalUrl": "https://use-land-property-data.service.gov.uk/",
-      "error": null,
-      "viaBrowser": true
-    },
-    {
-      "url": "https://www.gov.wales/welsh-index-multiple-deprivation-2025-series",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-sharing/data-sharing-a-code-of-practice/",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/statistical-data-sets/live-tables-on-local-government-finance",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://environment.data.gov.uk/dataset/32e2ff04-0c14-4544-b107-baa1552d0eee",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.security.gov.uk/",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/service-standard-reports",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://fingertips.phe.org.uk/profiles",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/search/transparency-and-freedom-of-information-releases?content_store_document_type=transparency",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://fingertips.phe.org.uk/profile/guidance/supporting-information/api",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/statistical-data-sets/live-tables-on-dwelling-stock-including-vacants",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.security.gov.uk/policy-and-guidance/secure-by-design/",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/collections/energy-performance-of-buildings-certificates",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://scotland.shinyapps.io/ScotPHO_profiles_tool/",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/collections/english-housing-survey-live-tables",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/statistical-data-sets/fire-statistics-data-tables",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/statistical-data-sets/live-tables-on-house-building",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/search-property-information-land-registry",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://environment.data.gov.uk/dataset/dae203a8-ba24-4c54-bab0-866b9faadb58",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/guidance/national-polygon-service",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/statistical-data-sets/live-tables-on-rents-lettings-and-tenancies",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/collections/hmcts-management-information",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/collections/hmcts-management-information-modernised-services",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/collections/family-food-statistics",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/statistical-data-sets/live-tables-on-homelessness",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/collections/immigration-statistics-quarterly-release",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://environment.data.gov.uk/dataset/9fede91f-5acd-4fd2-9bd8-98153fa3c2ff",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/statistical-data-sets/museums-and-galleries-monthly-visits",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/statistics/daily-visitors-to-dcms-sponsored-museums-and-galleries",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/statistical-data-sets/police-recorded-crime-and-outcomes-open-data-tables",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/collections/statistics-pupil-absence",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/collections/maintained-schools-and-academies-inspections-and-outcomes-official-statistics",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/collections/statistics-vocational-qualifications",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/statistical-data-sets/bus-statistics-data-tables",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/collections/driving-tests-and-instructors-statistics",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/collections/uk-vessel-lists",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://environment.data.gov.uk/dataset/692eaecf-d465-11e4-ac2e-f0def148f590",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/statistical-data-sets/mot-testing-data-for-great-britain",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/collections/national-travel-survey-statistics",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/collections/road-network-size-and-condition",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/statistical-data-sets/road-safety-open-data",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/guidance/connectivity-tool",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/publications/transport-connectivity-metric",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/collections/artificial-intelligence-resources-for-the-public-sector",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://environment.data.gov.uk/dataset/13787b9a-26a4-4775-8523-806d13af58fc",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/publications/data-ethics-framework",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://environment.data.gov.uk/public-register/view/index",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/data-ethics-guidance/the-model-for-responsible-innovation",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/publications/ai-insights/ai-insights-using-ai-to-manage-the-digital-heap-html",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/guidance/gds-api-technical-and-data-standards",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/publications/data-asset-management-policy-in-government",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/publications/identify-and-record-critical-data-assets",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/publications/record-metadata-to-describe-critical-data-assets",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/publications/data-ownership-in-government",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/publications/information-asset-owner-role-guidance",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/publications/the-government-data-quality-framework",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://environment.data.gov.uk/dataset/3fb3c2d7-292c-4e0a-bd5b-d8e4e1fe2947",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/publications/implementing-a-data-quality-action-plan",
-      "status": 200,
-      "finalUrl": "https://www.gov.uk/government/publications/implement-a-data-quality-action-plan",
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/collections/data-maturity-assessment-for-government",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/guidance/choose-tools-and-infrastructure-to-make-better-use-of-your-data",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/guidance/manage-your-data-for-access-and-reuse",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/data-protection",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/publications/data-sharing-governance-framework/data-sharing-governance-framework",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/guidance/record-information-about-data-sets-you-share-with-others",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/guidance/publish-reference-data-for-use-across-government",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://environment.data.gov.uk/dataset/562c9d56-7c2d-4d42-83bb-578d6e97a517",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/guidance/using-csv-file-format",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/guidance/data-protection-how-we-collect-and-share-research-data",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/publications/requesting-hmrc-data-guidance-for-public-bodies/how-to-request-data-from-hmrc",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/collections/open-standards-for-government-data-and-technology",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/collections/data-standards-authority",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/publications/uk-geospatial-data-standards-register/national-geospatial-data-standards-register",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/service-manual",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/guidance/the-technology-code-of-practice",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/guidance/make-better-use-of-data",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/news/introducing-the-government-data-quality-community",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://environment.data.gov.uk/dataset/21e15f12-0df8-4bfc-b763-45226c16a8ac",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://environment.data.gov.uk/water-quality",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/service-manual/communities/data-science-community",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/service-manual/communities/artificial-intelligence-community",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/service-manual/communities/ai-for-government-knowledge-information-management-community",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/service-manual/communities/data-and-artificial-intelligence-ethics-community",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/service-manual/communities/data-engineering-community",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/service-manual/communities/application-programming-interface-community",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/service-manual/communities/generative-ai-security-community",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/service-manual/communities",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/service-manual/technology/securing-your-information",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/guidance/principles-for-securing-personal-data-in-government-services",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    },
-    {
-      "url": "https://www.gov.uk/government/publications/a-blueprint-for-modern-digital-government/a-blueprint-for-modern-digital-government-html",
-      "status": 200,
-      "finalUrl": null,
-      "error": null,
-      "viaBrowser": false
-    }
-  ]
+	"checkedAt": "2026-06-08T21:53:23.396Z",
+	"summary": {
+		"total": 182,
+		"ok": 168,
+		"redirected": 13,
+		"blocked": 0,
+		"broken": 1
+	},
+	"results": [
+		{
+			"url": "https://www.bankofengland.co.uk/boeapps/database/Bank-Rate.asp",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://ratings.food.gov.uk/",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://register-of-charities.charitycommission.gov.uk/en/charity-search",
+			"status": 502,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/collections/commodity-prices",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/collections/electricity-statistics",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/collections/quarterly-energy-prices",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/statistical-data-sets/oil-and-petroleum-products-monthly-statistics",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.ons.gov.uk/economy/inflationandpriceindices",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://publichealthscotland.scot/publications/show-all-releases?id=20566",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://phw.nhs.wales/topic/child-measurement-programme/#reports",
+			"status": 200,
+			"finalUrl": "https://phw.nhs.wales/topic/child-measurement-programme/",
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://find-and-update.company-information.service.gov.uk/",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/statistics/uk-trade-in-numbers/uk-trade-in-numbers-web-version",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://reports.ofsted.gov.uk",
+			"status": 200,
+			"finalUrl": "https://reports.ofsted.gov.uk/",
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://digital.nhs.uk/data-and-information/publications/statistical/national-child-measurement-programme",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://ukhsa-dashboard.data.gov.uk/cover/childhood-vaccinations",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.health-ni.gov.uk/articles/health-review-statistics-pre-school-children",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://publichealthscotland.scot/publications/show-all-releases?id=20562",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://api.education.gov.uk/statistics/docs/",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://phw.nhs.wales/knowledge-article/cover-national-childhood-immunisation-uptake-data/",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://explore-education-statistics.service.gov.uk/find-statistics/childcare-and-early-years-provider-survey/releases",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.education-ni.gov.uk/topics/statistics-education",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://ons.metadata.works/browser/dataset/1378704",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/collections/early-years-and-childcare-statistics",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://ukhsa-dashboard.data.gov.uk/",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.scot/collections/early-learning-and-childcare-statistics/",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/livebirths/bulletins/birthsummarytablesenglandandwales/2024refreshedpopulations",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://datacatalogue.ukdataservice.ac.uk/series/series/200020#abstract",
+			"status": 200,
+			"finalUrl": "https://datacatalogue.ukdataservice.ac.uk/series/series/200020",
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://publichealthscotland.scot/publications/show-all-releases?id=20569",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://check-air-quality.service.gov.uk/",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://growingupinscotland.org.uk/scottish-government-reports",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://get-air-pollution-data.service.gov.uk/",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.metoffice.gov.uk/research/approach/collaboration/ukcp",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://phw.nhs.wales/",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://check-for-flooding.service.gov.uk/alerts-and-warnings",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://map.sepa.org.uk/floodmaps",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.nidirect.gov.uk/articles/check-risk-flooding-your-area",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.opendata.nhs.scot/dataset/primary-1-body-mass-index-bmi-statistics",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://explore-education-statistics.service.gov.uk/find-statistics?themeId=e6e31160-fe79-4556-f3a9-08d86094b9e8&sortBy=newest",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://naturalresources.wales/splash?orig=%2fflooding%2fcheck-your-flood-risk-by-postcode%2f",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/browse/childcare-parenting/childcare",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.arcgis.com/apps/webappviewer/index.html?id=17cd53dfc524433980cc333726a56386",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.metoffice.gov.uk",
+			"status": 200,
+			"finalUrl": "https://www.metoffice.gov.uk/",
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.scot/collections/scottish-index-of-multiple-deprivation-2020/",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://electionresults.parliament.uk/",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.ros.gov.uk",
+			"status": 200,
+			"finalUrl": "https://www.ros.gov.uk/",
+			"error": null,
+			"viaBrowser": true
+		},
+		{
+			"url": "https://www.planning.data.gov.uk",
+			"status": 200,
+			"finalUrl": "https://www.planning.data.gov.uk/",
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.ordnancesurvey.co.uk/products/os-gb-address",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://data-forestry.opendata.arcgis.com/datasets/0682c7cb180e4abe9dee7e4d5cc35784_0/explore",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.contractsfinder.service.gov.uk/Search",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://explore-education-statistics.service.gov.uk",
+			"status": 200,
+			"finalUrl": "https://explore-education-statistics.service.gov.uk/",
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://ncea.maps.arcgis.com/apps/instant/sidebar/index.html?appid=cf571f455b444e588aa94bbd22021cd3",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/bulletins/deathsregistrationsummarytables/2024",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://deprivation.communities.gov.uk/",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://naturalengland-defra.opendata.arcgis.com/datasets/Defra::sites-of-special-scientific-interest-england/about",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://webarchive.nationalarchives.gov.uk/ukgwa/20130103031008/http://www.defra.gov.uk/statistics/foodfarm/food/familyfood/",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://social-mobility.data.gov.uk/",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/collections/vaccine-uptake#cover-of-vaccination-evaluated-rapidly-programme",
+			"status": 200,
+			"finalUrl": "https://www.gov.uk/government/collections/vaccine-uptake",
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.ordnancesurvey.co.uk/customers/public-sector/public-sector-geospatial-agreement",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://ai.gov.uk/knowledge-hub/",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://connectivity-tool-lite.dft.gov.uk/index",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://maps.dft.gov.uk/maritime-statistics/index.html",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.legislation.gov.uk/ukpga/2018/12/contents/enacted",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.publichealth.hscni.net/publications?keys=statistical+profile+of+children%27s+health",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://ddat-capability-framework.service.gov.uk/",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://roadtraffic.dft.gov.uk",
+			"status": 200,
+			"finalUrl": "https://roadtraffic.dft.gov.uk/",
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://publichealthwales.shinyapps.io/ChildMeasurementProgrammeDashboard/",
+			"status": 202,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.nisra.gov.uk/statistics/people-and-communities/deprivation",
+			"status": 200,
+			"finalUrl": "https://www.nisra.gov.uk/statistics/people-and-communities/deprivation-and-poverty",
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://landregistry.data.gov.uk/app/ppd",
+			"status": 200,
+			"finalUrl": "http://landregistry.data.gov.uk/app/ppd/",
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.ncsc.gov.uk/",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://scotland.shinyapps.io/phs-vaccination-surveillance/",
+			"status": 202,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.opendata.nhs.scot/dataset/childhood-immunisation-statistics",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "http://api.gov.uk/",
+			"status": 200,
+			"finalUrl": "https://www.api.gov.uk/",
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.legislation.gov.uk/eur/2016/679/contents",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/collections/child-and-maternal-health-statistics#child-development-outcomes-at-2-to-2-and-a-half-years",
+			"status": 200,
+			"finalUrl": "https://www.gov.uk/government/collections/child-and-maternal-health-statistics",
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.publichealth.hscni.net/publications/annual-immunisation-and-vaccine-preventable-diseases-reports",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://analysisfunction.civilservice.gov.uk/",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.ons.gov.uk/aboutus/transparencyandgovernance/datastrategy/datastandards",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://landregistry.data.gov.uk/app/ukhpi/",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.ncsc.gov.uk/collection/risk-management",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/data-protection-impact-assessments-dpias/",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://mailchi.mp/dsit.gov.uk/data-newsletter",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.wales/statistics-and-research?keywords=&field_policy_areas%5B35%5D=35&field_stats_research_type%5B1%5D=1&All=All&published_after=&published_before=",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://fingertips.phe.org.uk/static-reports/obesity-physical-activity-nutrition/national-child-measurement-programme-2024-2025-academic-year.html",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/collections/education-and-outcomes-pathways-studies-eops",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.opendata.nhs.scot/group/early-child-development",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.compare-school-performance.service.gov.uk/",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/check-long-term-flood-risk",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://children2020s.ipsos.com/",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/collections/council-tax-statistics",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://fingertips.phe.org.uk/static-reports/health-trends-in-england/England/overview.html",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://use-land-property-data.service.gov.uk",
+			"status": 200,
+			"finalUrl": "https://use-land-property-data.service.gov.uk/",
+			"error": null,
+			"viaBrowser": true
+		},
+		{
+			"url": "https://www.gov.wales/welsh-index-multiple-deprivation-2025-series",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-sharing/data-sharing-a-code-of-practice/",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/statistical-data-sets/live-tables-on-local-government-finance",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://environment.data.gov.uk/dataset/32e2ff04-0c14-4544-b107-baa1552d0eee",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.security.gov.uk/",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/service-standard-reports",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://fingertips.phe.org.uk/profiles",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/search/transparency-and-freedom-of-information-releases?content_store_document_type=transparency",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://fingertips.phe.org.uk/profile/guidance/supporting-information/api",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/statistical-data-sets/live-tables-on-dwelling-stock-including-vacants",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.security.gov.uk/policy-and-guidance/secure-by-design/",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/collections/energy-performance-of-buildings-certificates",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://scotland.shinyapps.io/ScotPHO_profiles_tool/",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/collections/english-housing-survey-live-tables",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/statistical-data-sets/fire-statistics-data-tables",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/statistical-data-sets/live-tables-on-house-building",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/search-property-information-land-registry",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://environment.data.gov.uk/dataset/dae203a8-ba24-4c54-bab0-866b9faadb58",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/guidance/national-polygon-service",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/statistical-data-sets/live-tables-on-rents-lettings-and-tenancies",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/collections/hmcts-management-information",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/collections/hmcts-management-information-modernised-services",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/collections/family-food-statistics",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/statistical-data-sets/live-tables-on-homelessness",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/collections/immigration-statistics-quarterly-release",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://environment.data.gov.uk/dataset/9fede91f-5acd-4fd2-9bd8-98153fa3c2ff",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/statistical-data-sets/museums-and-galleries-monthly-visits",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/statistics/daily-visitors-to-dcms-sponsored-museums-and-galleries",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/statistical-data-sets/police-recorded-crime-and-outcomes-open-data-tables",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/collections/statistics-pupil-absence",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/collections/maintained-schools-and-academies-inspections-and-outcomes-official-statistics",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/collections/statistics-vocational-qualifications",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/statistical-data-sets/bus-statistics-data-tables",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/collections/driving-tests-and-instructors-statistics",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/collections/uk-vessel-lists",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://environment.data.gov.uk/dataset/692eaecf-d465-11e4-ac2e-f0def148f590",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/statistical-data-sets/mot-testing-data-for-great-britain",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/collections/national-travel-survey-statistics",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/collections/road-network-size-and-condition",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/statistical-data-sets/road-safety-open-data",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/guidance/connectivity-tool",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/publications/transport-connectivity-metric",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/collections/artificial-intelligence-resources-for-the-public-sector",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://environment.data.gov.uk/dataset/13787b9a-26a4-4775-8523-806d13af58fc",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/publications/data-ethics-framework",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://environment.data.gov.uk/public-register/view/index",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/data-ethics-guidance/the-model-for-responsible-innovation",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/publications/ai-insights/ai-insights-using-ai-to-manage-the-digital-heap-html",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/guidance/gds-api-technical-and-data-standards",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/publications/data-asset-management-policy-in-government",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/publications/identify-and-record-critical-data-assets",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/publications/record-metadata-to-describe-critical-data-assets",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/publications/data-ownership-in-government",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/publications/information-asset-owner-role-guidance",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/publications/the-government-data-quality-framework",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://environment.data.gov.uk/dataset/3fb3c2d7-292c-4e0a-bd5b-d8e4e1fe2947",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/publications/implementing-a-data-quality-action-plan",
+			"status": 200,
+			"finalUrl": "https://www.gov.uk/government/publications/implement-a-data-quality-action-plan",
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/collections/data-maturity-assessment-for-government",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/guidance/choose-tools-and-infrastructure-to-make-better-use-of-your-data",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/guidance/manage-your-data-for-access-and-reuse",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/data-protection",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/publications/data-sharing-governance-framework/data-sharing-governance-framework",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/guidance/record-information-about-data-sets-you-share-with-others",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/guidance/publish-reference-data-for-use-across-government",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://environment.data.gov.uk/dataset/562c9d56-7c2d-4d42-83bb-578d6e97a517",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/guidance/using-csv-file-format",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/guidance/data-protection-how-we-collect-and-share-research-data",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/publications/requesting-hmrc-data-guidance-for-public-bodies/how-to-request-data-from-hmrc",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/collections/open-standards-for-government-data-and-technology",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/collections/data-standards-authority",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/publications/uk-geospatial-data-standards-register/national-geospatial-data-standards-register",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/service-manual",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/guidance/the-technology-code-of-practice",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/guidance/make-better-use-of-data",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/news/introducing-the-government-data-quality-community",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://environment.data.gov.uk/dataset/21e15f12-0df8-4bfc-b763-45226c16a8ac",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://environment.data.gov.uk/water-quality",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/service-manual/communities/data-science-community",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/service-manual/communities/artificial-intelligence-community",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/service-manual/communities/ai-for-government-knowledge-information-management-community",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/service-manual/communities/data-and-artificial-intelligence-ethics-community",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/service-manual/communities/data-engineering-community",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/service-manual/communities/application-programming-interface-community",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/service-manual/communities/generative-ai-security-community",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/service-manual/communities",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/service-manual/technology/securing-your-information",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/guidance/principles-for-securing-personal-data-in-government-services",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		},
+		{
+			"url": "https://www.gov.uk/government/publications/a-blueprint-for-modern-digital-government/a-blueprint-for-modern-digital-government-html",
+			"status": 200,
+			"finalUrl": null,
+			"error": null,
+			"viaBrowser": false
+		}
+	]
 }
