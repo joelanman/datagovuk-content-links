@@ -51,8 +51,9 @@ npm test               # Run the test suite
 - **Report grouping** in the HTML report organizes issues by collection (e.g. `collections/education/...` → "Education") and page, with badge colours for status.
 - **HTML report** is generated automatically as part of step 3. Use `npm run report` to regenerate it from an existing JSON report.
 
-## Testing
+## Linting and testing
 
+- **Linter** - Biome. Run with `npm run lint` or `npm run format` to write changes.
 - **Runner** — Node.js built-in test runner (`node:test`). Run with `npm test`.
 - **Location** — Tests are colocated with source (`lib/*.test.js`).
 - **Assertions** — Uses `node:assert/strict` (`assert.equal`, `assert.deepStrictEqual`, `assert.rejects`).
