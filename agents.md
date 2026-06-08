@@ -17,10 +17,8 @@ npm start              # Full check (HTTP + LLM + reports)
 npm run http           # HTTP checks + reports (skip LLM)
 npm run llm            # LLM checks + reports (skip HTTP, use cached pages)
 npm run report         # Regenerate HTML from existing JSON report
-
-node index.js --file path/to/some.md   # Single file
-
-npm run clear-cache                    # Delete cached page texts and LLM results
+npm run check -- path/to/some.md   # Check a single file
+npm run clear-cache              # Delete cached page texts and LLM results
 ```
 
 ## Requirements

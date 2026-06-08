@@ -13,6 +13,7 @@
     "http": "node index.js --no-llm",
     "llm": "node index.js --no-http",
     "report": "node index.js --report-only",
+    "check": "node index.js --file",
     "clear-cache": "rm -rf tmp/llm-cache.json tmp/llm-page-texts"
   }
 }
