@@ -13,7 +13,7 @@ const fs = require("fs");
 const path = require("path");
 const nunjucks = require("nunjucks");
 
-const jsonPath = process.argv[2] || "link-check-report.json";
+const jsonPath = process.argv[2] || "output/link-check-report.json";
 const htmlPath = process.argv[3] || jsonPath.replace(/\.json$/, ".html");
 
 const report = JSON.parse(fs.readFileSync(jsonPath, "utf8"));

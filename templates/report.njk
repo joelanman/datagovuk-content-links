@@ -1,63 +1,58 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Link Check — {{ date }}</title>
-{% include "partials/report-styles.njk" %}
-</head>
-<body>
-<header>
-  <div class="container">
-    <h1>Link Check Report</h1>
-    <div class="date">{{ dateLong }}</div>
-  </div>
-</header>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Link Check — {{ date }}</title>
+        <link rel="stylesheet" href="css/report.css">
+    </head>
+    <body>
 
-<div class="container">
+        <div class="container">
 
-  <div class="dashboard">
-    <div class="card health">
-      <span class="num">{{ healthPercent }}%</span>
-      <span class="label">Link health</span>
-    </div>
-    <div class="card">
-      <span class="num">{{ summary.uniqueUrlsChecked or 0 }}</span>
-      <span class="label">URLs checked</span>
-    </div>
-    <div class="card">
-      <span class="num">{{ summary.httpOk or 0 }}</span>
-      <span class="label">HTTP OK</span>
-    </div>
-    <div class="card broken">
-      <span class="num">{{ summary.httpBroken or 0 }}</span>
-      <span class="label">Broken</span>
-    </div>
-    <div class="card redirect">
-      <span class="num">{{ summary.httpRedirected or 0 }}</span>
-      <span class="label">Redirects</span>
-    </div>
-    <div class="card stale">
-      <span class="num">{{ summary.llmStale or 0 }}</span>
-      <span class="label">Stale</span>
-    </div>
-    <div class="card">
-      <span class="num">{{ summary.filesScanned or 0 }}</span>
-      <span class="label">Files</span>
-    </div>
-  </div>
+            <header>
+                <h1>Link Check Report</h1>
+                <div class="date">{{ dateLong }}</div>
+            </header>
 
-  {% import "partials/section-block.njk" as section %}
+            <div class="dashboard">
+                <div class="card">
+                    <span class="num">{{ summary.uniqueUrlsChecked or 0 }}</span>
+                    <span class="label">URLs checked</span>
+                </div>
+                <div class="card health">
+                    <span class="num">{{ healthPercent }}%</span>
+                    <span class="label">Link health</span>
+                </div>
+                <div class="card">
+                    <span class="num">{{ summary.httpOk or 0 }}</span>
+                    <span class="label">HTTP OK</span>
+                </div>
+                <div class="card broken">
+                    <span class="num">{{ summary.httpBroken or 0 }}</span>
+                    <span class="label">Broken</span>
+                </div>
+                <div class="card redirect">
+                    <span class="num">{{ summary.httpRedirected or 0 }}</span>
+                    <span class="label">Redirects</span>
+                </div>
+                <div class="card stale">
+                    <span class="num">{{ summary.llmStale or 0 }}</span>
+                    <span class="label">Stale</span>
+                </div>
+                <div class="card">
+                    <span class="num">{{ summary.filesScanned or 0 }}</span>
+                    <span class="label">Files</span>
+                </div>
+            </div>
 
-  {{ section.sectionBlock("Broken links", brokenEntries, brokenCollections) }}
-  {{ section.sectionBlock("Stale / superseded", staleEntries, staleCollections) }}
-  {{ section.sectionBlock("Redirects", redirectEntries, redirectCollections) }}
-  {{ section.sectionBlock("All LLM results", llmEntries, llmCollections) }}
+            {% import "partials/section-block.njk" as section %}
 
-  <footer>
-    {{ summary.filesScanned or 0 }} files · {{ summary.uniqueUrlsChecked or 0 }} URLs · {{ summary.localDataOk or 0 }} local data files
-  </footer>
+            {{ section.sectionBlock("Broken links", brokenEntries, brokenCollections) }}
+            {{ section.sectionBlock("Stale / superseded", staleEntries, staleCollections) }}
+            {{ section.sectionBlock("Redirects", redirectEntries, redirectCollections) }}
+            {{ section.sectionBlock("All LLM results", llmEntries, llmCollections) }}
 
-</div>
-</body>
+        </div>
+    </body>
 </html>

@@ -1,91 +1,18 @@
 {
-  "checkedAt": "2026-06-07T10:52:42.778Z",
+  "checkedAt": "2026-06-08T12:02:57.968Z",
   "summary": {
     "filesScanned": 90,
     "externalUrlsTotal": 184,
     "uniqueUrlsChecked": 182,
-    "httpOk": 163,
+    "httpOk": 169,
     "httpRedirected": 13,
-    "httpBroken": 6,
+    "httpBroken": 0,
     "httpBlocked": 0,
     "llmStale": 5,
     "localDataOk": 15,
     "localDataMissing": 0
   },
-  "broken": [
-    {
-      "url": "https://environment.data.gov.uk/dataset/32e2ff04-0c14-4544-b107-baa1552d0eee",
-      "status": "TIMEOUT",
-      "error": "This operation was aborted",
-      "referencedBy": [
-        {
-          "file": "collections/environment/aerial-photography.md",
-          "title": "Aerial photography mapping",
-          "pageUrl": "https://www.data.gov.uk/collections/environment/aerial-photography"
-        }
-      ]
-    },
-    {
-      "url": "https://environment.data.gov.uk/dataset/dae203a8-ba24-4c54-bab0-866b9faadb58",
-      "status": "TIMEOUT",
-      "error": "This operation was aborted",
-      "referencedBy": [
-        {
-          "file": "collections/environment/aerial-photography.md",
-          "title": "Aerial photography mapping",
-          "pageUrl": "https://www.data.gov.uk/collections/environment/aerial-photography"
-        }
-      ]
-    },
-    {
-      "url": "https://environment.data.gov.uk/dataset/9fede91f-5acd-4fd2-9bd8-98153fa3c2ff",
-      "status": "TIMEOUT",
-      "error": "This operation was aborted",
-      "referencedBy": [
-        {
-          "file": "collections/environment/coastal-erosion.md",
-          "title": "Coastal erosion",
-          "pageUrl": "https://www.data.gov.uk/collections/environment/coastal-erosion"
-        }
-      ]
-    },
-    {
-      "url": "https://environment.data.gov.uk/dataset/3fb3c2d7-292c-4e0a-bd5b-d8e4e1fe2947",
-      "status": "TIMEOUT",
-      "error": "This operation was aborted",
-      "referencedBy": [
-        {
-          "file": "collections/environment/rail-noise.md",
-          "title": "Rail noise",
-          "pageUrl": "https://www.data.gov.uk/collections/environment/rail-noise"
-        }
-      ]
-    },
-    {
-      "url": "https://environment.data.gov.uk/dataset/562c9d56-7c2d-4d42-83bb-578d6e97a517",
-      "status": "TIMEOUT",
-      "error": "This operation was aborted",
-      "referencedBy": [
-        {
-          "file": "collections/environment/road-noise.md",
-          "title": "Road noise",
-          "pageUrl": "https://www.data.gov.uk/collections/environment/road-noise"
-        }
-      ]
-    },
-    {
-      "url": "https://environment.data.gov.uk/dataset/21e15f12-0df8-4bfc-b763-45226c16a8ac",
-      "status": "TIMEOUT",
-      "error": "This operation was aborted",
-      "referencedBy": [
-        {
-          "file": "collections/environment/storm-overflows.md",
-          "title": "Storm overflows",
-          "pageUrl": "https://www.data.gov.uk/collections/environment/storm-overflows"
-        }
-      ]
-    }
-  ],
+  "broken": [],
   "blocked": [],
   "redirects": [
     {
@@ -992,6 +919,38 @@
       ]
     },
     {
+      "url": "https://environment.data.gov.uk/dataset/32e2ff04-0c14-4544-b107-baa1552d0eee",
+      "status": "CURRENT",
+      "evidence": "No stale signals detected",
+      "newUrl": null,
+      "files": [
+        "collections/environment/aerial-photography.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/environment/aerial-photography.md",
+          "title": "Aerial photography mapping",
+          "pageUrl": "https://www.data.gov.uk/collections/environment/aerial-photography"
+        }
+      ]
+    },
+    {
+      "url": "https://environment.data.gov.uk/dataset/dae203a8-ba24-4c54-bab0-866b9faadb58",
+      "status": "CURRENT",
+      "evidence": "No stale signals detected",
+      "newUrl": null,
+      "files": [
+        "collections/environment/aerial-photography.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/environment/aerial-photography.md",
+          "title": "Aerial photography mapping",
+          "pageUrl": "https://www.data.gov.uk/collections/environment/aerial-photography"
+        }
+      ]
+    },
+    {
       "url": "https://check-air-quality.service.gov.uk/",
       "status": "CURRENT",
       "evidence": "No stale signals detected",
@@ -1036,6 +995,22 @@
           "file": "collections/environment/climate-projections.md",
           "title": "Climate projections",
           "pageUrl": "https://www.data.gov.uk/collections/environment/climate-projections"
+        }
+      ]
+    },
+    {
+      "url": "https://environment.data.gov.uk/dataset/9fede91f-5acd-4fd2-9bd8-98153fa3c2ff",
+      "status": "CURRENT",
+      "evidence": "The page title is 'National Coastal Erosion Risk Mapping (NCERM) - National (2024)' and the summary states 'This dataset succeeds National Coastal Erosion Risk Mapping (NCERM) - National (2018 - 2021)', indicating it is the current version replacing the 2018-2021 dataset. No stale signals like 'superseded' or 'replaced' are present in the text, and the URL does not contain '/enacted'.",
+      "newUrl": null,
+      "files": [
+        "collections/environment/coastal-erosion.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/environment/coastal-erosion.md",
+          "title": "Coastal erosion",
+          "pageUrl": "https://www.data.gov.uk/collections/environment/coastal-erosion"
         }
       ]
     },
@@ -1216,6 +1191,38 @@
       ]
     },
     {
+      "url": "https://environment.data.gov.uk/dataset/3fb3c2d7-292c-4e0a-bd5b-d8e4e1fe2947",
+      "status": "CURRENT",
+      "evidence": "The page title is 'Rail Noise - All Metrics - England Round 4' and the summary states the data is a product of analysis undertaken in 2022. There are no stale signals present in the text.",
+      "newUrl": null,
+      "files": [
+        "collections/environment/rail-noise.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/environment/rail-noise.md",
+          "title": "Rail noise",
+          "pageUrl": "https://www.data.gov.uk/collections/environment/rail-noise"
+        }
+      ]
+    },
+    {
+      "url": "https://environment.data.gov.uk/dataset/562c9d56-7c2d-4d42-83bb-578d6e97a517",
+      "status": "CURRENT",
+      "evidence": "Data is a product of the strategic noise mapping analysis undertaken in 2022 to meet the requirements of the Environmental Noise (England) Regulations 2006 (as amended).",
+      "newUrl": null,
+      "files": [
+        "collections/environment/road-noise.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/environment/road-noise.md",
+          "title": "Road noise",
+          "pageUrl": "https://www.data.gov.uk/collections/environment/road-noise"
+        }
+      ]
+    },
+    {
       "url": "https://naturalengland-defra.opendata.arcgis.com/datasets/Defra::sites-of-special-scientific-interest-england/about",
       "status": "CURRENT",
       "evidence": "<quote>",
@@ -1228,6 +1235,22 @@
           "file": "collections/environment/sites-of-special-scientific-interest.md",
           "title": "Sites of Special Scientific Interest",
           "pageUrl": "https://www.data.gov.uk/collections/environment/sites-of-special-scientific-interest"
+        }
+      ]
+    },
+    {
+      "url": "https://environment.data.gov.uk/dataset/21e15f12-0df8-4bfc-b763-45226c16a8ac",
+      "status": "CURRENT",
+      "evidence": "No stale signals detected",
+      "newUrl": null,
+      "files": [
+        "collections/environment/storm-overflows.md"
+      ],
+      "titles": [
+        {
+          "file": "collections/environment/storm-overflows.md",
+          "title": "Storm overflows",
+          "pageUrl": "https://www.data.gov.uk/collections/environment/storm-overflows"
         }
       ]
     },
