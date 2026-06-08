@@ -10,10 +10,10 @@
   },
   "scripts": {
     "start": "node index.js",
-    "http": "node index.js --no-llm",
-    "llm": "node index.js --no-http",
+    "http": "node index.js --http-only",
+    "llm": "node index.js --llm-only",
     "report": "node index.js --report-only",
-    "check": "node index.js --file",
+    "file": "node index.js --file",
     "clear-cache": "rm -rf tmp/llm-cache.json tmp/llm-page-texts"
   }
 }

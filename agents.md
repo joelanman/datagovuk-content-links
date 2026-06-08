@@ -49,8 +49,14 @@ npm run clear-cache              # Delete cached page texts and LLM results
 - **Report grouping** in the HTML report organizes issues by collection (e.g. `collections/education/...` → "Education") and page, with badge colours for status.
 - **HTML report** is generated automatically as part of step 3. Use `npm run report` to regenerate it from an existing JSON report.
 
+## Style conventions
+
+- **Naming** — Use simple, readable names for variables and functions. Prefer `listCollections` over `lsCol`, `page` over `p`.
+- **Clarity over cleverness** — Use simple flows and techniques. Avoid dense functional patterns like `.reduce` when a simple loop or `.map`/`.filter` chain is more readable. Avoid too many operations in one line.
+- **Think in context** — When making a change, consider the wider codebase. Would changing multiple files at once keep things more cohesive and simpler than changing a single file in isolation?
+
 ## Caching
 
-- `tmp/llm-page-texts/` — downloaded HTML (`.html`) and extracted Markdown (`.txt`) per URL. These persist between runs. Use `--no-http` to skip fetching and reuse cached texts.
+- `tmp/llm-page-texts/` — downloaded HTML (`.html`) per URL, saved during HTTP checks. Use `npm run llm` to skip fetching and reuse cached HTML.
 - `tmp/llm-cache.json` — LLM classification results keyed by URL.
 - `npm run clear-cache` wipes both. Next run will re-check everything fresh.
