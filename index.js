@@ -1,11 +1,11 @@
 #!/usr/bin/env node
-const { main } = require("../lib");
+const { main } = require("./lib");
 
 main().then(exitCode => {
   process.exit(exitCode);
 }).catch(async (error) => {
   // Clean up browser if it was started
-  const { closeBrowser } = require("../lib/http");
+  const { closeBrowser } = require("./lib/http");
   await closeBrowser();
 
   if (error.llmError) {

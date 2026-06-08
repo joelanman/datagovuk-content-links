@@ -9,8 +9,10 @@
     "turndown": "^7.2.4"
   },
   "scripts": {
-    "start": "node scripts/link-checker.js && npm run make-report",
-    "no-http": "node scripts/link-checker.js --no-http && npm run make-report",
-    "make-report": "node scripts/generate-html-report.js"
+    "start": "node index.js",
+    "http": "node index.js --no-llm",
+    "llm": "node index.js --no-http",
+    "report": "node index.js --report-only",
+    "clear-cache": "rm -rf tmp/llm-cache.json tmp/llm-page-texts"
   }
 }
