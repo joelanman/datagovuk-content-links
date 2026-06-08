@@ -15,6 +15,7 @@
 		"report": "node index.js --report-only",
 		"file": "node index.js --file",
 		"clear-cache": "rm -rf tmp/llm-cache.json tmp/llm-page-texts",
+		"test": "node --test",
 		"lint": "biome check",
 		"format": "biome check --write",
 		"lint-staged": "biome check --staged --write"
