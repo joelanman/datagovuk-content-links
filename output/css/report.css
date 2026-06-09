@@ -192,11 +192,11 @@ a:hover {
 	padding: 16px 0;
 }
 
-/* ── Collection grouping ── */
-.collection-group {
+/* ── Content grouping ── */
+.content-group {
 	margin-bottom: 20px;
 }
-.collection-title {
+.content-title {
 	font-size: 1.1rem;
 	font-weight: 500;
 	color: #444;
@@ -208,13 +208,13 @@ a:hover {
 	gap: 8px;
 	border-bottom: 1px solid #d8d5cc;
 }
-.collection-title:hover {
+.content-title:hover {
 	color: #111;
 }
-.collection-title::-webkit-details-marker {
+.content-title::-webkit-details-marker {
 	display: none;
 }
-.collection-title::before {
+.content-title::before {
 	content: "";
 	display: inline-block;
 	width: 0;
@@ -225,11 +225,11 @@ a:hover {
 	transition: transform 0.15s;
 	flex-shrink: 0;
 }
-.collection-group[open] > .collection-title::before {
+.content-group[open] > .content-title::before {
 	transform: rotate(90deg);
 	border-left-color: #555;
 }
-.collection-count {
+.content-count {
 	font-size: 0.8rem;
 	color: #999;
 	font-weight: 400;

@@ -48,10 +48,10 @@
 
             {% import "partials/section-block.njk" as section %}
 
-            {{ section.sectionBlock("Broken links", brokenEntries, brokenCollections, "broken") }}
-            {{ section.sectionBlock("Stale / superseded", staleEntries, staleCollections, "stale") }}
-            {{ section.sectionBlock("Redirects", redirectEntries, redirectCollections, "redirect") }}
-            {{ section.sectionBlock("All LLM results", llmEntries, llmCollections, "llm") }}
+            {{ section.sectionBlock("Broken links", brokenEntries, brokenBySection, "broken") }}
+            {{ section.sectionBlock("Stale / superseded", staleEntries, staleBySection, "stale") }}
+            {{ section.sectionBlock("Redirects", redirectEntries, redirectBySection, "redirect") }}
+            {{ section.sectionBlock("All LLM results", llmEntries, llmBySection, "llm") }}
 
         </div>
     </body>

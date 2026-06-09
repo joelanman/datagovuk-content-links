@@ -1,13 +1,13 @@
-{%- macro sectionBlock(title, entries, collections, type) -%}
+{%- macro sectionBlock(title, entries, sections, type) -%}
 <details class="section-group">
   <summary class="section-title">{{ title }} <span class="count">{{ entries.length }}</span></summary>
   {% if entries.length === 0 %}
     <p class="empty">None</p>
   {% else %}
-    {% for collection in collections %}
-      <details class="collection-group">
-        <summary class="collection-title">{{ collection.collectionTitle }} <span class="collection-count">{{ collection.total }}</span></summary>
-        {% for page in collection.pages %}
+    {% for section in sections %}
+      <details class="content-group">
+        <summary class="content-title">{{ section.sectionTitle }} <span class="content-count">{{ section.total }}</span></summary>
+        {% for page in section.pages %}
           <div class="page-group">
             <div class="page-title">
               {% if page.pageUrl %}
